@@ -32,4 +32,4 @@
 
 *"Transforming the Malaysian Retail Experience through Smart Retailing: A Strategic Marketing Challenge for MyRasa SmartMart". The original case materials are not included. Only my own analysis is shared here.*
 
-*Prepared by Dr. Shabnam.*
+*Prepared by Shabnam Mohammed Sameer.*
