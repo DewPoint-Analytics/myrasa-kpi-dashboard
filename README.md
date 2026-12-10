@@ -26,6 +26,8 @@
 
 *A single self-contained HTML page built with D3.js. It contains the decision gate, six KPI cards, pilot vs comparison trend charts with the baseline shaded, and a guardrail table. Hover over any chart to see its values.*
 
+*A TOE panel groups the KPIs and guardrails into Technology, Organisation and Environment contexts, rates each context as Ready, Needs work or At risk, and says what it means for management.*
+
 *A scenario lab at the top makes the data playable. Pick a month to load a hypothetical seasonal scenario (festive peaks tend to come out Green, school holidays Red and then Amber while guardrails recover), or drag four levers (shopper demand, kiosk reliability, Host staffing and customer trust) and watch the decision, KPIs, charts and guardrails update. The decision rules never change. "Original case data" restores the scenario described above. View it at the link above, or download `index.html` and open it in any browser. It works offline.*
 
 > ⚠️ *All dashboard figures are hypothetical. They were invented to show how management would use the framework. They are not case findings or forecasts.*
