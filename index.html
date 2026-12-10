@@ -165,10 +165,10 @@ dash.calc('kpi_effects', {
       const effect = (cb == null || ca == null) ? null : (pa - pb) - (ca - cb);
       const th = num(t.threshold);
       const headline = kind === 'level' ? pa : effect;
-      const met = t.kpi === 'K2' ? headline <= th : t.kpi === 'K5' ? headline > th : headline >= th;
+      const met = headline != null && (t.kpi === 'K2' ? headline <= th : t.kpi === 'K5' ? headline > th : headline >= th);
       return { kpi: t.kpi, name: t.name, rule: t.rule, unit: t.unit, kind,
         pilot_before: rd(pb, d), pilot_after: rd(pa, d), comp_before: rd(cb, d), comp_after: rd(ca, d),
-        effect: rd(effect, d), headline: rd(headline, d), status: met ? 'Meets target' : 'Below target' };
+        effect: rd(effect, d), raw_effect: effect, headline: rd(headline, d), status: met ? 'Meets target' : 'Below target' };
     });
   },
 });
@@ -202,8 +202,12 @@ dash.calc('gate', {
     const repeat = (kpi_effects.find(k => k.kpi === 'K5') || {}).effect;
     const held8 = guardrail_status.filter(g => g.weeks_held >= 8).length;
     const breachedNow = guardrail_status.some(g => g.status === 'Breached');
-    const status = (breachedNow || contrib < 0 || repeat < 0) ? 'Red'
-      : (met >= 4 && contrib >= 0 && held8 === guardrail_status.length) ? 'Green' : 'Amber';
+    const rawContrib = (kpi_effects.find(k => k.kpi === 'K6') || {}).raw_effect;
+    const rawRepeat = (kpi_effects.find(k => k.kpi === 'K5') || {}).raw_effect;
+    const missing = kpi_effects.some(k => k.headline == null);
+    const status = (breachedNow || rawContrib < 0 || rawRepeat < 0) ? 'Red'
+      : missing ? 'Amber'
+      : (met >= 4 && rawContrib >= 0 && held8 === guardrail_status.length) ? 'Green' : 'Amber';
     return [{ gate: 'Month 9', status, kpis_met: met, contribution_effect: contrib, guardrails_held_8wk: held8 }];
   },
 });
