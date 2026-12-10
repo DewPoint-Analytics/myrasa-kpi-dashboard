@@ -1,0 +1,1001 @@
+visit_id,visit_date,week,month,group,outlet,matched_pilot,segment,channel,app_planned,offer_redeemed,personalisation_opt_in,checkout_min,unassisted,help_requested,help_within_standard,rated_easy,repeat_90d,basket_rm,margin_rm
+V0001,2025-11-10,-11,-2,Pilot outlets,Cheras,Cheras,Older shoppers,Click & collect,0,0,0,3.6,,1,1,0,0,99.64,19.92
+V0002,2025-11-10,-11,-2,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,0,2.3,,0,,0,0,56.16,11.16
+V0003,2025-11-10,-11,-2,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,0,7.4,,0,,1,1,112.78,23.61
+V0004,2025-11-11,-11,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),0,0,0,2.7,1,0,,1,0,93.63,20.4
+V0005,2025-11-12,-11,-2,Comparison outlets,Skudai,Johor Bahru,University students,Staffed lane,0,0,0,5.5,,1,1,1,0,47.76,9.31
+V0006,2025-11-13,-11,-2,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,0,0,0,5.0,0,0,,0,1,66.72,14.38
+V0007,2025-11-13,-11,-2,Comparison outlets,Skudai,Johor Bahru,University students,Staffed lane,0,0,1,3.6,,0,,0,0,36.99,6.94
+V0008,2025-11-14,-11,-2,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,0,4.1,,0,,1,1,73.31,14.93
+V0009,2025-11-15,-11,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,0,2.7,,0,,1,0,107.64,22.48
+V0010,2025-11-16,-11,-2,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,0,9.1,,0,,1,0,89.51,18.49
+V0011,2025-11-16,-11,-2,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,0,0,0,8.1,,0,,1,1,92.77,19.21
+V0012,2025-11-17,-10,-2,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,1,0,1,3.4,1,0,,1,0,53.31,11.43
+V0013,2025-11-17,-10,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Self-checkout kiosk,0,0,0,9.0,0,0,,1,1,30.79,6.47
+V0014,2025-11-19,-10,-2,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,0,0,0,6.0,,1,1,1,0,21.92,3.62
+V0015,2025-11-19,-10,-2,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Self-checkout kiosk,0,0,1,6.2,1,0,,1,0,43.73,9.32
+V0016,2025-11-19,-10,-2,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,0,0,1,4.4,1,0,,0,0,70.63,15.24
+V0017,2025-11-19,-10,-2,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,1,17.9,,1,0,1,0,58.14,11.59
+V0018,2025-11-20,-10,-2,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Self-checkout kiosk,0,0,1,3.5,0,0,,0,0,59.05,12.69
+V0019,2025-11-20,-10,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Scan & go (app),1,0,1,4.8,1,0,,1,0,73.72,16.02
+V0020,2025-11-21,-10,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,University students,Scan & go (app),0,0,0,9.8,1,0,,1,0,59.67,12.93
+V0021,2025-11-22,-10,-2,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Self-checkout kiosk,1,0,0,3.4,1,0,,0,1,61.87,13.31
+V0022,2025-11-22,-10,-2,Pilot outlets,Cheras,Cheras,Young families,Scan & go (app),0,0,0,3.7,1,1,1,1,1,51.2,11.06
+V0023,2025-11-22,-10,-2,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Self-checkout kiosk,1,0,0,4.3,1,0,,1,1,22.92,4.74
+V0024,2025-11-22,-10,-2,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,1,0,1,2.6,,0,,1,0,100.69,20.95
+V0025,2025-11-22,-10,-2,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,0,5.2,,0,,0,0,74.97,15.29
+V0026,2025-11-23,-10,-2,Pilot outlets,George Town,George Town,Working professionals,Staffed lane,1,0,0,7.6,,0,,1,1,86.95,17.93
+V0027,2025-11-23,-10,-2,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Self-checkout kiosk,0,0,0,3.8,1,0,,1,1,44.37,9.46
+V0028,2025-11-23,-10,-2,Comparison outlets,Kepong,Cheras,University students,Staffed lane,0,0,1,3.0,,0,,1,0,21.73,3.58
+V0029,2025-11-23,-10,-2,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,0,15.9,,0,,1,0,96.77,20.09
+V0030,2025-11-24,-9,-2,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,1,0,1,2.3,1,0,,1,0,125.78,27.37
+V0031,2025-11-25,-9,-2,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Scan & go (app),1,0,0,10.3,1,0,,1,1,47.17,10.18
+V0032,2025-11-25,-9,-2,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Scan & go (app),1,1,1,4.2,1,0,,1,0,76.85,16.71
+V0033,2025-11-25,-9,-2,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,1,8.7,,1,0,0,1,59.42,11.87
+V0034,2025-11-25,-9,-2,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,4.1,,0,,0,1,65.35,13.18
+V0035,2025-11-26,-9,-2,Pilot outlets,George Town,George Town,Value-conscious households,Self-checkout kiosk,0,0,0,14.7,0,0,,0,0,85.37,18.48
+V0036,2025-11-26,-9,-2,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,0,5.7,,0,,0,0,145.93,30.9
+V0037,2025-11-27,-9,-2,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,1,0,0,2.0,,0,,0,1,41.52,7.13
+V0038,2025-11-29,-9,-2,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,0,0,0,6.5,1,0,,0,1,78.17,16.9
+V0039,2025-11-29,-9,-2,Pilot outlets,George Town,George Town,Working professionals,Click & collect,0,0,1,1.5,,0,,1,0,46.64,8.26
+V0040,2025-11-29,-9,-2,Pilot outlets,George Town,George Town,Gen Z & millennials,Scan & go (app),1,0,1,3.7,1,0,,0,0,63.3,13.73
+V0041,2025-11-29,-9,-2,Pilot outlets,Ipoh,Ipoh,University students,Scan & go (app),1,0,1,8.4,1,0,,0,0,90.39,19.69
+V0042,2025-11-29,-9,-2,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Scan & go (app),1,1,1,7.2,1,0,,1,0,55.3,11.97
+V0043,2025-11-30,-9,-2,Pilot outlets,George Town,George Town,University students,Self-checkout kiosk,1,0,1,5.7,1,0,,0,1,43.54,9.28
+V0044,2025-11-30,-9,-2,Pilot outlets,George Town,George Town,Older shoppers,Staffed lane,0,0,1,5.1,,1,0,1,0,76.24,15.57
+V0045,2025-11-30,-9,-2,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,1,0,2.8,1,0,,1,0,50.6,10.83
+V0046,2025-11-30,-9,-2,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Self-checkout kiosk,0,0,0,9.3,1,0,,0,0,41.24,8.77
+V0047,2025-11-30,-9,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Click & collect,1,0,1,8.8,,0,,1,1,69.67,13.33
+V0048,2025-12-01,-8,-2,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,0,3.6,,0,,1,0,81.38,16.7
+V0049,2025-12-01,-8,-2,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,1,0,0,19.5,,0,,1,0,32.5,5.95
+V0050,2025-12-02,-8,-2,Pilot outlets,Ipoh,Ipoh,Young families,Staffed lane,1,1,0,5.5,,1,0,0,1,205.45,44.0
+V0051,2025-12-02,-8,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Scan & go (app),0,0,1,7.6,1,0,,1,1,80.47,17.5
+V0052,2025-12-04,-8,-2,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Self-checkout kiosk,0,0,1,12.5,1,0,,1,0,49.5,10.59
+V0053,2025-12-04,-8,-2,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Staffed lane,1,0,0,2.5,,1,1,1,0,55.48,11.01
+V0054,2025-12-04,-8,-2,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,5.1,,0,,1,1,140.3,29.67
+V0055,2025-12-04,-8,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Self-checkout kiosk,0,0,0,5.1,1,1,1,0,0,41.84,8.9
+V0056,2025-12-04,-8,-2,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,1,9.6,,0,,1,1,44.56,8.6
+V0057,2025-12-04,-8,-2,Comparison outlets,Subang Jaya,Petaling Jaya,University students,Staffed lane,0,0,1,6.7,,0,,1,0,42.2,8.08
+V0058,2025-12-04,-8,-2,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,5.0,,0,,1,0,91.69,18.97
+V0059,2025-12-04,-8,-2,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,0,0,0,5.5,,0,,0,0,62.04,12.45
+V0060,2025-12-05,-8,-2,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,0,0,1,4.1,,0,,0,0,49.61,9.71
+V0061,2025-12-05,-8,-2,Pilot outlets,George Town,George Town,University students,Scan & go (app),0,0,1,3.1,1,0,,1,0,34.5,7.39
+V0062,2025-12-05,-8,-2,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Self-checkout kiosk,1,0,1,4.4,1,1,1,1,1,66.44,14.32
+V0063,2025-12-05,-8,-2,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,1,6.9,,0,,1,0,142.97,30.25
+V0064,2025-12-05,-8,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Staffed lane,1,1,1,9.8,,0,,1,1,62.3,12.51
+V0065,2025-12-06,-8,-2,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Self-checkout kiosk,0,0,0,14.4,1,0,,0,0,128.78,28.03
+V0066,2025-12-07,-8,-2,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),1,1,0,4.1,1,0,,1,0,83.22,18.11
+V0067,2025-12-07,-8,-2,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,0,6.1,,0,,1,0,45.14,8.73
+V0068,2025-12-07,-8,-2,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,1,0,0,14.9,,0,,1,1,74.3,15.15
+V0069,2025-12-07,-8,-2,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,0,22.2,,0,,1,0,71.02,14.42
+V0070,2025-12-08,-7,-1,Pilot outlets,George Town,George Town,Gen Z & millennials,Scan & go (app),0,0,1,5.2,1,0,,1,1,87.18,18.98
+V0071,2025-12-08,-7,-1,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,1,0,0,4.4,,1,1,1,1,63.58,12.79
+V0072,2025-12-08,-7,-1,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,0,4.2,,0,,1,0,28.37,5.04
+V0073,2025-12-09,-7,-1,Pilot outlets,Cheras,Cheras,Working professionals,Self-checkout kiosk,1,0,0,6.0,1,0,,0,1,40.78,8.67
+V0074,2025-12-09,-7,-1,Pilot outlets,Cheras,Cheras,Working professionals,Scan & go (app),0,0,1,3.3,1,0,,1,0,91.32,19.89
+V0075,2025-12-10,-7,-1,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,0,0,1,13.1,1,0,,1,0,110.14,23.93
+V0076,2025-12-10,-7,-1,Pilot outlets,George Town,George Town,Older shoppers,Self-checkout kiosk,0,0,0,2.8,1,0,,1,0,60.88,13.09
+V0077,2025-12-10,-7,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),0,0,0,3.3,1,0,,1,0,25.48,5.41
+V0078,2025-12-11,-7,-1,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,0,0,0,5.8,,0,,1,0,26.28,4.58
+V0079,2025-12-11,-7,-1,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,15.1,,0,,1,0,51.68,10.17
+V0080,2025-12-11,-7,-1,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,0,0,1,5.7,,0,,1,0,72.75,14.8
+V0081,2025-12-12,-7,-1,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,1,0,0,9.6,,0,,0,0,76.44,15.62
+V0082,2025-12-12,-7,-1,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Staffed lane,1,0,1,4.7,,0,,1,1,51.33,10.09
+V0083,2025-12-12,-7,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,1,1,0,4.5,1,1,0,0,0,48.11,10.28
+V0084,2025-12-13,-7,-1,Pilot outlets,Ipoh,Ipoh,Young families,Click & collect,0,0,1,2.2,,0,,1,0,118.51,24.07
+V0085,2025-12-13,-7,-1,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,0,4.8,,0,,0,0,106.56,22.24
+V0086,2025-12-13,-7,-1,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,0,5.9,,0,,0,0,93.31,19.33
+V0087,2025-12-14,-7,-1,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,0,0,1,6.2,1,0,,1,1,89.05,19.29
+V0088,2025-12-14,-7,-1,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Scan & go (app),0,0,1,3.1,1,0,,0,0,66.16,14.36
+V0089,2025-12-14,-7,-1,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,1,10.2,,1,0,1,1,63.9,12.86
+V0090,2025-12-14,-7,-1,Comparison outlets,Kepong,Cheras,University students,Staffed lane,1,1,0,10.8,,0,,1,1,49.33,9.65
+V0091,2025-12-14,-7,-1,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,9.8,,0,,0,1,60.72,12.16
+V0092,2025-12-15,-6,-1,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,1,6.5,,0,,1,1,58.85,11.75
+V0093,2025-12-15,-6,-1,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,0,0,0,13.0,1,0,,0,0,46.26,9.88
+V0094,2025-12-16,-6,-1,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,1,8.9,,0,,1,0,63.68,12.81
+V0095,2025-12-16,-6,-1,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),1,0,1,7.2,1,1,1,1,1,43.75,9.43
+V0096,2025-12-17,-6,-1,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,1,0,0,5.5,0,0,,1,1,67.43,14.53
+V0097,2025-12-17,-6,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,10.7,,0,,0,0,45.06,8.71
+V0098,2025-12-17,-6,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,1,8.1,,0,,1,0,71.98,14.64
+V0099,2025-12-17,-6,-1,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,1,13.2,,0,,1,0,46.54,9.04
+V0100,2025-12-18,-6,-1,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Self-checkout kiosk,0,0,1,2.4,1,0,,1,0,52.89,11.34
+V0101,2025-12-19,-6,-1,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,0,0,0,3.8,,1,0,1,1,82.75,17.01
+V0102,2025-12-19,-6,-1,Pilot outlets,Cheras,Cheras,Older shoppers,Staffed lane,0,0,1,3.7,,0,,1,1,73.61,14.99
+V0103,2025-12-19,-6,-1,Pilot outlets,Ipoh,Ipoh,University students,Staffed lane,1,1,0,7.1,,0,,1,0,44.16,8.52
+V0104,2025-12-20,-6,-1,Pilot outlets,George Town,George Town,University students,Self-checkout kiosk,1,1,0,8.2,1,0,,1,0,73.85,15.95
+V0105,2025-12-20,-6,-1,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,1,1,5.3,0,0,,1,1,78.9,17.06
+V0106,2025-12-20,-6,-1,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,1,8.0,,1,1,1,1,81.48,16.73
+V0107,2025-12-21,-6,-1,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,0,0,0,3.8,,0,,0,0,153.12,32.49
+V0108,2025-12-21,-6,-1,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,0,0,1,13.3,1,0,,1,0,92.89,20.14
+V0109,2025-12-21,-6,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Scan & go (app),0,0,1,6.5,1,0,,1,1,99.95,21.79
+V0110,2025-12-21,-6,-1,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,1,1,0,8.3,,0,,0,1,65.87,13.29
+V0111,2025-12-22,-5,-1,Pilot outlets,Cheras,Cheras,Older shoppers,Staffed lane,0,0,0,8.2,,1,1,0,0,44.46,8.58
+V0112,2025-12-22,-5,-1,Pilot outlets,Cheras,Cheras,University students,Scan & go (app),1,0,1,4.1,1,0,,1,0,21.2,4.46
+V0113,2025-12-22,-5,-1,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,0,2.9,,0,,1,1,71.61,14.55
+V0114,2025-12-23,-5,-1,Pilot outlets,Cheras,Cheras,University students,Staffed lane,1,1,0,3.5,,1,1,1,0,48.61,9.49
+V0115,2025-12-23,-5,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Self-checkout kiosk,1,0,0,3.8,1,0,,1,0,54.74,11.74
+V0116,2025-12-23,-5,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Self-checkout kiosk,1,0,0,6.9,1,1,1,1,1,101.31,21.99
+V0117,2025-12-23,-5,-1,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,1,0,0,7.2,,0,,0,0,115.26,24.16
+V0118,2025-12-24,-5,-1,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,1,31.4,,1,1,1,1,72.01,14.64
+V0119,2025-12-25,-5,-1,Pilot outlets,Cheras,Cheras,Older shoppers,Staffed lane,0,0,0,2.1,,0,,1,1,65.8,13.28
+V0120,2025-12-25,-5,-1,Pilot outlets,George Town,George Town,Older shoppers,Staffed lane,0,0,0,7.3,,0,,0,1,107.77,22.51
+V0121,2025-12-26,-5,-1,Pilot outlets,Cheras,Cheras,Value-conscious households,Staffed lane,0,0,1,5.6,,0,,1,0,76.34,15.59
+V0122,2025-12-26,-5,-1,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Staffed lane,0,0,1,16.7,,0,,0,0,101.02,21.02
+V0123,2025-12-26,-5,-1,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Staffed lane,1,1,0,5.8,,0,,1,1,61.93,12.42
+V0124,2025-12-26,-5,-1,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,1,0,0,3.8,,0,,1,1,71.71,14.58
+V0125,2025-12-27,-5,-1,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,0,0,1,4.4,,0,,1,0,130.85,27.59
+V0126,2025-12-27,-5,-1,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,0,3.8,,0,,1,0,95.3,19.77
+V0127,2025-12-28,-5,-1,Pilot outlets,Cheras,Cheras,Older shoppers,Staffed lane,0,0,0,6.9,,0,,1,0,30.09,5.42
+V0128,2025-12-28,-5,-1,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,1,1,0,10.9,,0,,1,1,49.76,9.75
+V0129,2025-12-30,-4,-1,Pilot outlets,George Town,George Town,Value-conscious households,Self-checkout kiosk,0,0,1,7.8,1,0,,1,0,68.1,14.68
+V0130,2025-12-30,-4,-1,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,15.5,,0,,1,0,58.72,11.72
+V0131,2025-12-31,-4,-1,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,0,0,0,8.3,,0,,0,0,51.61,10.15
+V0132,2025-12-31,-4,-1,Pilot outlets,George Town,George Town,Working professionals,Click & collect,1,1,0,3.5,,1,0,0,0,75.1,14.52
+V0133,2025-12-31,-4,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,1,0,0,3.6,1,0,,1,1,240.66,52.65
+V0134,2025-12-31,-4,-1,Comparison outlets,Subang Jaya,Petaling Jaya,University students,Staffed lane,0,0,0,4.7,,1,1,1,0,33.6,6.19
+V0135,2026-01-01,-4,-1,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,1,1,0,2.9,,0,,1,1,55.51,10.21
+V0136,2026-01-01,-4,-1,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Self-checkout kiosk,0,0,1,10.1,1,1,1,1,0,87.24,18.89
+V0137,2026-01-01,-4,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Click & collect,0,0,1,8.7,,0,,1,0,91.14,18.05
+V0138,2026-01-02,-4,-1,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Scan & go (app),1,0,0,1.8,1,0,,1,1,52.83,11.42
+V0139,2026-01-02,-4,-1,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,0,5.1,,1,1,0,0,32.49,5.95
+V0140,2026-01-03,-4,-1,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,0,0,1,4.2,1,0,,1,1,59.75,12.84
+V0141,2026-01-03,-4,-1,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,10.0,,0,,1,1,77.34,15.81
+V0142,2026-01-04,-4,-1,Pilot outlets,Cheras,Cheras,Young families,Click & collect,1,1,1,5.0,,0,,1,0,88.02,17.36
+V0143,2026-01-04,-4,-1,Pilot outlets,Ipoh,Ipoh,Young families,Scan & go (app),1,0,0,6.1,1,0,,1,1,73.88,16.05
+V0144,2026-01-04,-4,-1,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,1,1,0,5.4,1,0,,0,1,56.84,12.2
+V0145,2026-01-04,-4,-1,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,0,8.8,,0,,1,0,55.88,11.09
+V0146,2026-01-05,-3,0,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,0,2.3,,1,1,1,0,33.36,6.14
+V0147,2026-01-05,-3,0,Pilot outlets,Cheras,Cheras,University students,Self-checkout kiosk,0,0,1,7.3,1,0,,1,0,29.89,6.28
+V0148,2026-01-05,-3,0,Comparison outlets,Skudai,Johor Bahru,Young families,Staffed lane,0,0,0,4.0,,0,,1,1,83.86,17.25
+V0149,2026-01-05,-3,0,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,0,3.8,,0,,0,0,50.69,9.95
+V0150,2026-01-06,-3,0,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,0,0,0,2.2,,0,,1,0,72.99,14.86
+V0151,2026-01-06,-3,0,Pilot outlets,Cheras,Cheras,Working professionals,Scan & go (app),1,0,0,7.1,0,1,1,1,0,54.98,11.9
+V0152,2026-01-07,-3,0,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,1,0,0,6.0,,0,,0,0,50.58,9.93
+V0153,2026-01-07,-3,0,Pilot outlets,Cheras,Cheras,Working professionals,Click & collect,0,0,1,2.0,,0,,1,1,77.72,15.1
+V0154,2026-01-07,-3,0,Pilot outlets,Cheras,Cheras,Value-conscious households,Staffed lane,1,0,0,3.8,,0,,1,0,60.92,12.2
+V0155,2026-01-07,-3,0,Pilot outlets,George Town,George Town,Working professionals,Staffed lane,1,0,0,9.6,,0,,1,0,113.52,23.77
+V0156,2026-01-07,-3,0,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,1,0,1,8.9,1,0,,1,0,78.59,16.99
+V0157,2026-01-07,-3,0,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Self-checkout kiosk,1,0,1,5.8,1,0,,1,0,85.83,18.58
+V0158,2026-01-08,-3,0,Pilot outlets,Cheras,Cheras,Working professionals,Staffed lane,1,1,0,7.7,,0,,0,0,48.46,9.46
+V0159,2026-01-08,-3,0,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,2.9,,1,0,1,0,81.07,16.64
+V0160,2026-01-08,-3,0,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,4.7,,0,,0,0,44.14,8.51
+V0161,2026-01-09,-3,0,Pilot outlets,Cheras,Cheras,Working professionals,Scan & go (app),1,0,1,3.9,1,0,,1,1,141.29,30.88
+V0162,2026-01-09,-3,0,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Self-checkout kiosk,1,0,0,6.3,1,0,,1,0,99.71,21.64
+V0163,2026-01-09,-3,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Click & collect,0,0,1,4.4,,0,,0,1,89.52,17.69
+V0164,2026-01-09,-3,0,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,0,6.6,,0,,1,0,71.46,14.52
+V0165,2026-01-10,-3,0,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Scan & go (app),1,1,1,6.6,0,0,,0,1,37.86,8.13
+V0166,2026-01-10,-3,0,Pilot outlets,Ipoh,Ipoh,Older shoppers,Click & collect,0,0,1,5.0,,1,0,0,1,50.74,9.16
+V0167,2026-01-10,-3,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,1,2.7,,0,,0,0,59.36,11.86
+V0168,2026-01-10,-3,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Click & collect,1,0,1,1.5,,0,,1,0,78.99,15.38
+V0169,2026-01-11,-3,0,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Scan & go (app),0,0,0,3.1,1,0,,1,0,62.52,13.55
+V0170,2026-01-11,-3,0,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Self-checkout kiosk,0,0,0,2.1,1,1,1,0,0,125.87,27.39
+V0171,2026-01-11,-3,0,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,0,10.7,,0,,1,0,66.37,13.4
+V0172,2026-01-12,-2,0,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,0,2.2,,0,,1,1,81.29,16.68
+V0173,2026-01-13,-2,0,Pilot outlets,Cheras,Cheras,Working professionals,Staffed lane,0,0,0,15.6,,0,,1,0,61.5,12.33
+V0174,2026-01-13,-2,0,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,1,3.9,,0,,1,0,40.8,7.78
+V0175,2026-01-14,-2,0,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,0,1.6,,0,,1,0,71.98,14.64
+V0176,2026-01-14,-2,0,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,0,6.0,,0,,1,1,102.38,21.32
+V0177,2026-01-15,-2,0,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,1,5.0,,0,,1,0,43.49,8.37
+V0178,2026-01-15,-2,0,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,0,0,0,4.1,0,0,,0,0,49.01,10.48
+V0179,2026-01-15,-2,0,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,0,6.7,,1,1,1,1,42.67,8.19
+V0180,2026-01-15,-2,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,0,6.4,,0,,0,1,49.26,9.64
+V0181,2026-01-15,-2,0,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,1,8.0,,1,1,1,0,69.27,14.04
+V0182,2026-01-16,-2,0,Pilot outlets,Cheras,Cheras,Working professionals,Click & collect,1,0,1,1.8,,0,,0,0,72.9,14.04
+V0183,2026-01-16,-2,0,Pilot outlets,George Town,George Town,University students,Scan & go (app),1,0,1,2.4,1,1,1,0,1,30.83,6.58
+V0184,2026-01-16,-2,0,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Self-checkout kiosk,0,0,1,6.4,0,0,,1,0,78.21,16.91
+V0185,2026-01-16,-2,0,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,6.7,,0,,1,0,46.73,9.08
+V0186,2026-01-16,-2,0,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,34.6,,1,1,1,1,76.03,15.53
+V0187,2026-01-17,-2,0,Pilot outlets,Ipoh,Ipoh,University students,Scan & go (app),0,0,1,2.4,1,0,,1,1,27.54,5.86
+V0188,2026-01-17,-2,0,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Self-checkout kiosk,1,0,1,21.8,1,0,,1,1,50.01,10.7
+V0189,2026-01-17,-2,0,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Self-checkout kiosk,0,0,1,18.8,1,0,,0,0,49.89,10.68
+V0190,2026-01-17,-2,0,Pilot outlets,Johor Bahru,Johor Bahru,University students,Scan & go (app),1,1,0,7.1,1,0,,0,1,35.8,7.68
+V0191,2026-01-17,-2,0,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,7.3,,0,,0,0,50.54,9.92
+V0192,2026-01-17,-2,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,0,0,1,7.0,0,0,,1,0,68.13,14.69
+V0193,2026-01-17,-2,0,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,5.7,,0,,0,0,36.28,6.78
+V0194,2026-01-18,-2,0,Comparison outlets,Kepong,Cheras,University students,Staffed lane,0,0,1,4.9,,0,,0,0,30.2,5.44
+V0195,2026-01-18,-2,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Self-checkout kiosk,1,1,0,2.7,0,0,,1,0,160.36,34.98
+V0196,2026-01-19,-1,0,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Click & collect,0,0,0,2.1,,0,,0,0,83.15,16.29
+V0197,2026-01-19,-1,0,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Staffed lane,1,0,1,7.7,,1,1,1,1,49.48,9.69
+V0198,2026-01-19,-1,0,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Click & collect,0,0,0,2.2,,0,,1,0,63.1,11.88
+V0199,2026-01-19,-1,0,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,15.4,,1,1,1,1,71.74,14.58
+V0200,2026-01-19,-1,0,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,6.1,,1,1,1,0,82.87,17.03
+V0201,2026-01-20,-1,0,Pilot outlets,George Town,George Town,Value-conscious households,Staffed lane,1,0,0,3.9,,0,,1,1,122.93,25.84
+V0202,2026-01-20,-1,0,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Staffed lane,0,0,0,6.0,,1,1,1,0,84.95,17.49
+V0203,2026-01-20,-1,0,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,1,0,0,6.1,,0,,0,0,44.82,8.66
+V0204,2026-01-21,-1,0,Pilot outlets,George Town,George Town,Older shoppers,Staffed lane,0,0,0,15.7,,1,1,1,0,54.14,10.71
+V0205,2026-01-21,-1,0,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,0,0,1,14.4,,0,,1,0,14.91,2.08
+V0206,2026-01-22,-1,0,Pilot outlets,Ipoh,Ipoh,Older shoppers,Self-checkout kiosk,1,0,0,4.5,0,0,,0,0,95.56,20.72
+V0207,2026-01-22,-1,0,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,1,0,1,2.4,1,1,0,1,1,20.92,4.3
+V0208,2026-01-22,-1,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,10.6,,0,,1,1,112.19,23.48
+V0209,2026-01-23,-1,0,Pilot outlets,George Town,George Town,Working professionals,Scan & go (app),0,0,1,1.4,1,0,,0,1,42.84,9.22
+V0210,2026-01-23,-1,0,Pilot outlets,George Town,George Town,University students,Staffed lane,0,0,0,7.1,,0,,1,0,50.97,10.01
+V0211,2026-01-23,-1,0,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,1,4.2,,0,,0,1,89.64,18.52
+V0212,2026-01-24,-1,0,Pilot outlets,Cheras,Cheras,University students,Scan & go (app),1,0,1,1.7,0,0,,0,1,42.1,9.06
+V0213,2026-01-24,-1,0,Pilot outlets,Ipoh,Ipoh,Young families,Click & collect,0,0,0,1.1,,0,,0,0,104.87,21.07
+V0214,2026-01-25,-1,0,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Self-checkout kiosk,1,0,0,4.6,1,0,,1,1,54.19,11.62
+V0215,2026-01-26,0,0,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,1,7.2,,0,,1,1,65.86,13.29
+V0216,2026-01-26,0,0,Pilot outlets,Ipoh,Ipoh,Working professionals,Scan & go (app),0,0,0,4.6,1,0,,1,0,62.05,13.45
+V0217,2026-01-26,0,0,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,1,1,1,7.9,1,0,,0,0,73.64,15.9
+V0218,2026-01-26,0,0,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Scan & go (app),0,0,1,4.1,1,0,,1,0,37.15,7.97
+V0219,2026-01-26,0,0,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,0,4.5,,0,,1,0,71.55,14.54
+V0220,2026-01-27,0,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Scan & go (app),1,0,0,1.7,1,0,,0,0,45.72,9.86
+V0221,2026-01-29,0,0,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,1,11.5,,0,,1,1,63.2,12.7
+V0222,2026-01-30,0,0,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,1,0,0,21.2,,0,,1,1,101.04,21.03
+V0223,2026-01-30,0,0,Pilot outlets,Ipoh,Ipoh,Working professionals,Scan & go (app),0,0,0,2.9,1,0,,1,1,45.51,9.81
+V0224,2026-01-30,0,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),1,0,1,6.3,0,0,,1,0,58.97,12.77
+V0225,2026-01-30,0,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,1,0,0,3.2,1,1,1,1,1,123.08,26.78
+V0226,2026-01-30,0,0,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,0,6.9,,0,,1,0,58.59,11.69
+V0227,2026-01-31,0,0,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,0,12.1,,1,1,0,0,71.32,14.49
+V0228,2026-01-31,0,0,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,0,0,0,11.5,,1,0,1,1,103.92,21.66
+V0229,2026-01-31,0,0,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Self-checkout kiosk,0,0,1,2.8,0,0,,0,0,132.0,28.74
+V0230,2026-01-31,0,0,Pilot outlets,Petaling Jaya,Petaling Jaya,University students,Self-checkout kiosk,1,0,1,7.3,1,1,1,1,0,41.48,8.83
+V0231,2026-01-31,0,0,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),1,1,0,3.0,1,0,,1,0,107.82,23.52
+V0232,2026-01-31,0,0,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,0,7.2,,1,1,1,1,52.66,10.39
+V0233,2026-02-01,0,0,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,0,0,0,6.4,,0,,0,0,56.66,11.27
+V0234,2026-02-01,0,0,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,1,0,1,1.6,1,0,,1,0,106.36,23.1
+V0235,2026-02-02,1,1,Pilot outlets,George Town,George Town,University students,Scan & go (app),1,0,1,3.8,1,0,,1,0,38.67,8.31
+V0236,2026-02-02,1,1,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,0,0,0,3.1,,0,,1,1,58.84,10.94
+V0237,2026-02-02,1,1,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,1,9.8,,0,,1,0,57.6,11.47
+V0238,2026-02-02,1,1,Pilot outlets,Ipoh,Ipoh,Young families,Self-checkout kiosk,0,0,1,6.3,0,0,,1,0,62.08,13.36
+V0239,2026-02-02,1,1,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,1,5.0,,0,,1,0,82.11,16.86
+V0240,2026-02-03,1,1,Pilot outlets,Cheras,Cheras,Value-conscious households,Staffed lane,0,0,1,8.0,,0,,0,1,98.94,20.57
+V0241,2026-02-03,1,1,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Click & collect,1,0,0,8.1,,0,,1,1,110.59,22.33
+V0242,2026-02-03,1,1,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,1,0,1,2.9,,0,,1,1,43.65,8.4
+V0243,2026-02-04,1,1,Pilot outlets,Ipoh,Ipoh,Older shoppers,Self-checkout kiosk,0,0,0,15.2,1,1,1,0,1,68.07,14.68
+V0244,2026-02-05,1,1,Pilot outlets,George Town,George Town,Working professionals,Scan & go (app),1,0,0,4.2,1,0,,1,0,70.88,15.39
+V0245,2026-02-05,1,1,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,0,6.2,,0,,1,0,36.82,6.9
+V0246,2026-02-05,1,1,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,1,0,1,10.4,0,1,1,0,0,84.84,18.36
+V0247,2026-02-06,1,1,Pilot outlets,George Town,George Town,Value-conscious households,Self-checkout kiosk,0,0,1,6.5,1,0,,0,0,60.78,13.07
+V0248,2026-02-06,1,1,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,0,4.6,,0,,1,0,52.63,10.38
+V0249,2026-02-06,1,1,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,0,2.9,,0,,0,1,36.93,6.92
+V0250,2026-02-07,1,1,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,0,2.7,,0,,1,0,84.61,17.41
+V0251,2026-02-07,1,1,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,10.8,,0,,0,1,43.93,8.46
+V0252,2026-02-08,1,1,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),0,0,0,3.4,1,0,,0,0,70.4,15.29
+V0253,2026-02-08,1,1,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Self-checkout kiosk,1,0,1,2.3,1,0,,1,1,55.51,11.91
+V0254,2026-02-08,1,1,Pilot outlets,Cheras,Cheras,Working professionals,Scan & go (app),0,0,0,5.1,1,1,0,1,1,45.03,9.71
+V0255,2026-02-09,2,1,Pilot outlets,Cheras,Cheras,Older shoppers,Staffed lane,0,0,1,4.8,,1,0,0,0,83.67,17.21
+V0256,2026-02-10,2,1,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Click & collect,0,0,1,3.8,,0,,1,0,23.27,3.12
+V0257,2026-02-10,2,1,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,0,5.1,,0,,1,0,38.56,7.28
+V0258,2026-02-11,2,1,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Click & collect,0,0,0,3.4,,0,,0,0,67.95,12.95
+V0259,2026-02-11,2,1,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,1,2.9,,0,,0,1,33.01,6.06
+V0260,2026-02-11,2,1,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,1,0,0,7.2,,0,,1,0,46.88,9.11
+V0261,2026-02-12,2,1,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,1,0,0,6.9,,1,1,1,1,43.87,8.45
+V0262,2026-02-12,2,1,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,1,1,1,5.4,,0,,0,1,52.78,10.41
+V0263,2026-02-12,2,1,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),1,1,0,6.4,1,0,,1,0,40.94,8.81
+V0264,2026-02-12,2,1,Pilot outlets,Ipoh,Ipoh,Young families,Click & collect,1,1,0,2.8,,0,,1,1,139.37,28.66
+V0265,2026-02-12,2,1,Pilot outlets,Ipoh,Ipoh,Young families,Click & collect,0,0,1,5.9,,1,1,0,0,84.16,16.52
+V0266,2026-02-12,2,1,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Self-checkout kiosk,1,1,0,6.6,1,0,,1,0,69.61,15.01
+V0267,2026-02-12,2,1,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Self-checkout kiosk,0,0,1,1.9,1,1,0,0,1,74.54,16.1
+V0268,2026-02-13,2,1,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,1,6.2,,0,,1,0,42.45,8.14
+V0269,2026-02-13,2,1,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,0,0,1,11.1,1,0,,0,0,85.9,18.6
+V0270,2026-02-14,2,1,Pilot outlets,Petaling Jaya,Petaling Jaya,University students,Self-checkout kiosk,1,1,0,3.4,1,0,,0,1,25.81,5.38
+V0271,2026-02-15,2,1,Pilot outlets,Cheras,Cheras,Working professionals,Staffed lane,1,1,1,4.9,,0,,1,0,104.04,21.69
+V0272,2026-02-15,2,1,Pilot outlets,George Town,George Town,Value-conscious households,Self-checkout kiosk,1,1,0,2.7,1,0,,1,1,98.6,21.39
+V0273,2026-02-15,2,1,Pilot outlets,George Town,George Town,University students,Scan & go (app),1,1,1,8.3,1,0,,1,1,22.87,4.83
+V0274,2026-02-15,2,1,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Scan & go (app),1,0,0,9.7,1,0,,0,1,62.44,13.54
+V0275,2026-02-15,2,1,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,4.1,,0,,0,0,95.15,19.73
+V0276,2026-02-16,3,1,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Click & collect,1,0,1,6.5,,0,,0,0,44.58,7.81
+V0277,2026-02-16,3,1,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Click & collect,0,0,0,3.0,,1,0,0,0,69.87,13.37
+V0278,2026-02-16,3,1,Comparison outlets,Subang Jaya,Petaling Jaya,University students,Staffed lane,1,1,1,10.1,,0,,0,1,63.15,12.69
+V0279,2026-02-16,3,1,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,12.6,,1,1,1,0,67.93,13.74
+V0280,2026-02-17,3,1,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,1,0,0,8.6,,0,,1,1,30.37,5.48
+V0281,2026-02-17,3,1,Pilot outlets,George Town,George Town,Young families,Self-checkout kiosk,0,0,1,3.8,1,0,,0,0,92.78,20.11
+V0282,2026-02-17,3,1,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,1,0,0,6.1,,0,,1,0,68.07,13.78
+V0283,2026-02-18,3,1,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,1,1,0,7.8,,0,,0,0,38.28,7.22
+V0284,2026-02-19,3,1,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),1,0,1,3.0,0,0,,0,1,66.36,14.4
+V0285,2026-02-19,3,1,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Scan & go (app),0,0,1,4.0,1,1,0,1,1,65.25,14.16
+V0286,2026-02-20,3,1,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,0,1,7.4,1,0,,0,0,104.95,22.79
+V0287,2026-02-20,3,1,Comparison outlets,Kepong,Cheras,University students,Staffed lane,0,0,0,8.5,,1,1,1,0,42.64,8.18
+V0288,2026-02-21,3,1,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,0,0,1,4.8,,0,,0,0,98.23,20.41
+V0289,2026-02-21,3,1,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,0,0,1,5.0,1,0,,0,0,61.24,13.17
+V0290,2026-02-21,3,1,Pilot outlets,George Town,George Town,Value-conscious households,Staffed lane,0,0,1,10.2,,1,0,1,0,76.58,15.65
+V0291,2026-02-21,3,1,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Self-checkout kiosk,1,0,0,5.4,1,0,,1,0,46.3,9.89
+V0292,2026-02-21,3,1,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,5.1,,1,1,1,0,73.23,14.91
+V0293,2026-02-21,3,1,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,1,1,1,3.6,,1,1,1,1,49.73,9.74
+V0294,2026-02-22,3,1,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,1,0,0,5.1,,0,,0,0,50.15,9.83
+V0295,2026-02-22,3,1,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,1,1,1,7.2,,0,,1,1,57.14,11.37
+V0296,2026-02-23,4,1,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,1,11.2,,1,1,1,0,82.57,16.97
+V0297,2026-02-23,4,1,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Self-checkout kiosk,1,1,1,2.8,1,0,,1,0,77.11,16.66
+V0298,2026-02-23,4,1,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,0,10.3,,0,,0,0,98.86,20.55
+V0299,2026-02-24,4,1,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Click & collect,1,1,0,7.2,,0,,1,0,40.29,6.86
+V0300,2026-02-24,4,1,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,3.7,,0,,1,1,131.18,27.66
+V0301,2026-02-24,4,1,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,1,8.0,,0,,1,1,54.13,10.71
+V0302,2026-02-25,4,1,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),0,0,0,14.2,1,1,1,1,0,53.06,11.47
+V0303,2026-02-25,4,1,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Staffed lane,0,0,1,9.2,,0,,1,1,82.55,16.96
+V0304,2026-02-25,4,1,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,1,1,1,3.2,,0,,0,0,87.12,17.97
+V0305,2026-02-26,4,1,Pilot outlets,George Town,George Town,Young families,Click & collect,1,1,0,9.3,,0,,1,1,72.76,14.01
+V0306,2026-02-27,4,1,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,0,3.3,,0,,1,0,98.45,20.46
+V0307,2026-02-27,4,1,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,0,4.2,,0,,1,1,36.24,6.77
+V0308,2026-02-27,4,1,Pilot outlets,George Town,George Town,Young families,Click & collect,0,0,1,3.6,,0,,1,0,117.02,23.74
+V0309,2026-02-28,4,1,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,0,8.7,,0,,0,0,73.76,15.03
+V0310,2026-02-28,4,1,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,0,0,1,11.8,,0,,1,1,90.74,18.76
+V0311,2026-02-28,4,1,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),1,0,1,4.4,1,0,,1,0,97.26,21.2
+V0312,2026-02-28,4,1,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Self-checkout kiosk,0,0,0,10.2,1,0,,1,1,47.28,10.1
+V0313,2026-02-28,4,1,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,0,0,1,3.7,1,0,,1,0,57.23,12.29
+V0314,2026-02-28,4,1,Pilot outlets,George Town,George Town,Gen Z & millennials,Scan & go (app),1,0,0,12.3,1,0,,0,0,45.57,9.83
+V0315,2026-03-01,4,1,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,0,0,0,10.1,,1,1,1,0,58.56,11.68
+V0316,2026-03-01,4,1,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,1,0,0,3.0,1,0,,1,1,138.1,30.08
+V0317,2026-03-01,4,1,Pilot outlets,Ipoh,Ipoh,Young families,Click & collect,1,0,0,9.7,,0,,1,1,99.79,19.95
+V0318,2026-03-01,4,1,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,0,4.1,,1,0,1,0,87.6,18.07
+V0319,2026-03-01,4,1,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Staffed lane,1,1,1,3.6,,0,,1,1,155.45,33.0
+V0320,2026-03-01,4,1,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Self-checkout kiosk,0,0,0,7.5,1,0,,1,0,89.29,19.34
+V0321,2026-03-01,4,1,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,0,0,0,8.0,,1,1,1,0,44.8,8.66
+V0322,2026-03-03,5,2,Pilot outlets,Cheras,Cheras,Working professionals,Self-checkout kiosk,0,0,0,10.7,1,0,,1,1,59.03,12.69
+V0323,2026-03-03,5,2,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Scan & go (app),0,0,0,8.2,1,1,0,1,1,39.73,8.54
+V0324,2026-03-03,5,2,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,1,3.6,,1,1,1,1,63.08,12.68
+V0325,2026-03-04,5,2,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,0,0,0,5.4,,1,1,1,0,166.69,35.47
+V0326,2026-03-04,5,2,Pilot outlets,Petaling Jaya,Petaling Jaya,University students,Scan & go (app),0,0,1,4.7,0,0,,1,0,37.65,8.08
+V0327,2026-03-05,5,2,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,0,0,1,3.1,,0,,1,0,42.86,8.23
+V0328,2026-03-05,5,2,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,1,1,0,4.5,1,0,,1,0,52.8,11.32
+V0329,2026-03-05,5,2,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,0,0,0,6.4,,0,,1,0,80.39,16.49
+V0330,2026-03-05,5,2,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,0,13.0,,0,,1,0,50.45,9.9
+V0331,2026-03-06,5,2,Pilot outlets,George Town,George Town,Gen Z & millennials,Click & collect,0,0,1,3.3,,1,1,1,1,73.5,14.17
+V0332,2026-03-06,5,2,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Scan & go (app),0,0,0,9.1,1,0,,0,0,47.06,10.15
+V0333,2026-03-06,5,2,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,0,3.0,,0,,0,1,65.85,13.29
+V0334,2026-03-06,5,2,Comparison outlets,Subang Jaya,Petaling Jaya,University students,Staffed lane,0,0,0,3.8,,0,,1,0,30.06,5.41
+V0335,2026-03-06,5,2,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,1,0,1,6.6,,0,,1,0,66.11,13.34
+V0336,2026-03-07,5,2,Pilot outlets,Cheras,Cheras,Older shoppers,Staffed lane,1,1,0,10.0,,0,,1,1,52.24,10.29
+V0337,2026-03-07,5,2,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Self-checkout kiosk,1,1,0,4.7,1,0,,1,1,71.86,15.51
+V0338,2026-03-07,5,2,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,1,0,1,5.4,,0,,0,1,86.22,17.77
+V0339,2026-03-08,5,2,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Click & collect,1,0,1,3.9,,0,,1,0,85.95,16.91
+V0340,2026-03-08,5,2,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,1,1,1,14.1,,0,,0,0,87.33,18.01
+V0341,2026-03-08,5,2,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,1,0,0,10.4,,1,1,1,0,76.2,15.56
+V0342,2026-03-09,6,2,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Self-checkout kiosk,0,0,0,6.4,1,0,,1,0,47.99,10.26
+V0343,2026-03-09,6,2,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,1,2.4,,0,,0,1,39.98,7.6
+V0344,2026-03-09,6,2,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,1,1,0,4.3,,0,,1,1,66.88,13.51
+V0345,2026-03-09,6,2,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,1,4.6,,0,,1,1,57.35,11.42
+V0346,2026-03-09,6,2,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,1,2.8,,0,,1,1,58.7,11.71
+V0347,2026-03-10,6,2,Pilot outlets,Cheras,Cheras,Working professionals,Scan & go (app),1,0,1,2.9,1,0,,0,0,85.02,18.5
+V0348,2026-03-10,6,2,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,0,0,1,2.9,1,0,,1,1,36.76,7.79
+V0349,2026-03-10,6,2,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,1,1,0,8.3,,0,,0,1,37.21,6.99
+V0350,2026-03-10,6,2,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,1,9.2,,0,,0,0,38.19,7.2
+V0351,2026-03-10,6,2,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,1,1,0,6.0,,1,0,1,0,67.71,13.7
+V0352,2026-03-11,6,2,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,1,1,0,7.8,1,1,1,1,1,98.09,21.28
+V0353,2026-03-11,6,2,Pilot outlets,Ipoh,Ipoh,Young families,Self-checkout kiosk,0,0,1,5.7,1,0,,1,0,53.7,11.51
+V0354,2026-03-11,6,2,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Click & collect,1,0,1,2.7,,0,,1,1,33.65,5.4
+V0355,2026-03-11,6,2,Comparison outlets,Skudai,Johor Bahru,University students,Staffed lane,1,0,0,7.8,,0,,1,0,20.55,3.32
+V0356,2026-03-12,6,2,Pilot outlets,Cheras,Cheras,Value-conscious households,Staffed lane,1,1,0,2.6,,0,,1,0,53.74,10.62
+V0357,2026-03-12,6,2,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,5.6,,0,,1,1,54.25,10.74
+V0358,2026-03-13,6,2,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Self-checkout kiosk,1,1,1,4.6,1,0,,0,0,77.21,16.69
+V0359,2026-03-13,6,2,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),0,0,1,8.1,1,0,,1,1,67.35,14.62
+V0360,2026-03-14,6,2,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,0,6.1,,1,0,1,1,87.09,17.96
+V0361,2026-03-14,6,2,Comparison outlets,Skudai,Johor Bahru,Young families,Staffed lane,0,0,0,14.9,,0,,1,0,62.18,12.48
+V0362,2026-03-15,6,2,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Staffed lane,1,0,0,3.0,,0,,1,1,59.64,11.92
+V0363,2026-03-15,6,2,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Self-checkout kiosk,0,0,0,9.9,0,1,1,0,0,60.14,12.93
+V0364,2026-03-15,6,2,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,7.3,,0,,1,0,65.77,13.27
+V0365,2026-03-15,6,2,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,1,4.8,,0,,1,0,46.96,9.13
+V0366,2026-03-16,7,2,Pilot outlets,George Town,George Town,Value-conscious households,Click & collect,1,1,0,2.7,,0,,1,1,42.71,7.4
+V0367,2026-03-16,7,2,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,0,7.3,,0,,1,1,50.77,9.97
+V0368,2026-03-16,7,2,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,1,1,1,3.8,,0,,1,0,27.99,4.96
+V0369,2026-03-17,7,2,Pilot outlets,George Town,George Town,Young families,Staffed lane,1,0,0,10.4,,1,1,0,0,60.4,12.09
+V0370,2026-03-17,7,2,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,1,0,0,6.3,1,0,,0,0,66.45,14.32
+V0371,2026-03-18,7,2,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,0,1,3.6,1,0,,1,0,57.99,12.46
+V0372,2026-03-18,7,2,Pilot outlets,Ipoh,Ipoh,Working professionals,Scan & go (app),0,0,1,5.6,1,0,,1,1,72.4,15.73
+V0373,2026-03-19,7,2,Pilot outlets,Cheras,Cheras,Value-conscious households,Staffed lane,0,0,1,6.6,,0,,1,1,87.07,17.96
+V0374,2026-03-19,7,2,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Click & collect,1,0,0,2.5,,0,,0,0,50.28,9.06
+V0375,2026-03-20,7,2,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,0,0,0,7.8,,0,,1,0,84.06,17.29
+V0376,2026-03-21,7,2,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,0,13.0,,0,,1,0,98.79,20.53
+V0377,2026-03-21,7,2,Pilot outlets,Cheras,Cheras,Working professionals,Scan & go (app),0,0,1,6.0,1,0,,1,0,52.81,11.42
+V0378,2026-03-21,7,2,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,1,0,1,2.9,1,0,,0,0,51.18,10.96
+V0379,2026-03-21,7,2,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,0,9.9,,1,1,1,0,59.94,11.99
+V0380,2026-03-21,7,2,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,1,14.5,,0,,0,0,56.84,11.3
+V0381,2026-03-21,7,2,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,0,4.0,,1,1,0,0,82.19,16.88
+V0382,2026-03-22,7,2,Pilot outlets,Cheras,Cheras,Working professionals,Self-checkout kiosk,1,1,0,5.4,1,0,,1,1,35.94,7.61
+V0383,2026-03-22,7,2,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,1,0,7.6,1,0,,1,0,29.36,6.16
+V0384,2026-03-22,7,2,Pilot outlets,Johor Bahru,Johor Bahru,University students,Scan & go (app),1,0,1,4.6,1,0,,1,0,29.24,6.23
+V0385,2026-03-23,8,2,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,0,0,1,6.9,1,0,,1,0,84.7,18.33
+V0386,2026-03-23,8,2,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Scan & go (app),1,1,1,3.6,1,0,,1,0,76.48,16.63
+V0387,2026-03-24,8,2,Pilot outlets,Ipoh,Ipoh,University students,Scan & go (app),1,0,1,4.4,1,0,,0,0,39.61,8.51
+V0388,2026-03-24,8,2,Pilot outlets,Johor Bahru,Johor Bahru,University students,Staffed lane,0,0,1,2.1,,0,,1,0,47.15,9.17
+V0389,2026-03-24,8,2,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,0,5.1,,0,,1,0,61.14,12.25
+V0390,2026-03-25,8,2,Pilot outlets,Cheras,Cheras,Value-conscious households,Self-checkout kiosk,1,1,0,4.4,1,1,1,0,0,69.56,15.0
+V0391,2026-03-25,8,2,Pilot outlets,George Town,George Town,Gen Z & millennials,Scan & go (app),0,0,1,8.9,1,0,,0,1,43.15,9.29
+V0392,2026-03-25,8,2,Pilot outlets,George Town,George Town,Gen Z & millennials,Scan & go (app),1,0,0,3.8,0,0,,1,0,69.35,15.06
+V0393,2026-03-25,8,2,Pilot outlets,George Town,George Town,Value-conscious households,Self-checkout kiosk,0,0,1,5.8,1,0,,0,0,57.91,12.44
+V0394,2026-03-25,8,2,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Self-checkout kiosk,1,0,0,4.4,1,0,,1,0,37.93,8.04
+V0395,2026-03-26,8,2,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,1,0,0,2.4,,0,,1,0,53.5,10.57
+V0396,2026-03-27,8,2,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,0,0,0,2.9,1,0,,1,1,60.84,13.08
+V0397,2026-03-27,8,2,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,3.6,,0,,0,0,87.49,18.05
+V0398,2026-03-28,8,2,Pilot outlets,George Town,George Town,University students,Staffed lane,0,0,0,2.4,,0,,0,0,29.76,5.35
+V0399,2026-03-28,8,2,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Click & collect,1,0,1,2.2,,0,,1,1,99.56,19.9
+V0400,2026-03-28,8,2,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,1,3.9,,0,,0,0,63.37,12.74
+V0401,2026-03-29,8,2,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Scan & go (app),1,1,1,5.2,1,0,,0,0,97.94,21.35
+V0402,2026-03-30,9,3,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Staffed lane,0,0,1,3.1,,0,,1,0,57.0,11.34
+V0403,2026-03-30,9,3,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Click & collect,1,1,1,2.5,,1,1,1,1,77.17,14.98
+V0404,2026-03-30,9,3,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,0,0,0,6.7,,0,,0,1,39.63,7.52
+V0405,2026-03-31,9,3,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,0,4.6,,0,,0,1,39.26,7.44
+V0406,2026-03-31,9,3,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Click & collect,0,0,0,12.4,,0,,1,1,52.69,9.59
+V0407,2026-03-31,9,3,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,1,7.0,,0,,1,0,112.46,23.54
+V0408,2026-03-31,9,3,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,5.1,,1,0,1,0,140.19,29.64
+V0409,2026-04-01,9,3,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Scan & go (app),1,1,0,5.9,1,0,,1,0,54.63,11.82
+V0410,2026-04-01,9,3,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,8.7,,1,1,1,1,57.74,11.5
+V0411,2026-04-01,9,3,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,1,0,1,4.7,,0,,1,0,34.74,6.44
+V0412,2026-04-01,9,3,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,0,2.3,,0,,1,0,39.43,7.47
+V0413,2026-04-01,9,3,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,0,18.7,,0,,1,0,108.81,22.74
+V0414,2026-04-02,9,3,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,1,1,0,17.6,1,0,,0,1,119.79,26.05
+V0415,2026-04-02,9,3,Pilot outlets,George Town,George Town,Value-conscious households,Self-checkout kiosk,1,0,0,1.8,1,0,,1,0,93.07,20.18
+V0416,2026-04-02,9,3,Pilot outlets,George Town,George Town,Older shoppers,Self-checkout kiosk,0,0,1,5.8,1,0,,0,0,87.76,19.01
+V0417,2026-04-02,9,3,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Click & collect,0,0,0,0.5,,0,,1,1,145.0,29.9
+V0418,2026-04-03,9,3,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Self-checkout kiosk,0,0,1,6.4,1,0,,1,0,33.73,7.12
+V0419,2026-04-03,9,3,Pilot outlets,George Town,George Town,Working professionals,Click & collect,0,0,0,3.5,,0,,1,1,82.66,16.19
+V0420,2026-04-03,9,3,Pilot outlets,Ipoh,Ipoh,Older shoppers,Self-checkout kiosk,0,0,1,8.4,1,0,,0,1,54.37,11.66
+V0421,2026-04-03,9,3,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,0,9.5,,0,,1,0,44.62,8.62
+V0422,2026-04-03,9,3,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Self-checkout kiosk,0,0,1,2.9,1,0,,0,0,88.14,19.09
+V0423,2026-04-03,9,3,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,1,4.5,,0,,0,0,121.32,25.49
+V0424,2026-04-04,9,3,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,1,0,0,2.0,,0,,1,0,44.35,7.76
+V0425,2026-04-05,9,3,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,0,2.6,,0,,0,1,78.57,16.09
+V0426,2026-04-05,9,3,Pilot outlets,Petaling Jaya,Petaling Jaya,University students,Scan & go (app),1,0,1,1.6,1,0,,1,0,21.09,4.44
+V0427,2026-04-06,10,3,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,1,10.1,,0,,1,0,67.77,13.71
+V0428,2026-04-06,10,3,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,0,7.7,,0,,1,0,66.63,13.46
+V0429,2026-04-06,10,3,Pilot outlets,George Town,George Town,Older shoppers,Staffed lane,1,0,0,4.1,,1,1,1,1,68.33,13.83
+V0430,2026-04-06,10,3,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,1,8.9,,0,,0,1,89.04,18.39
+V0431,2026-04-07,10,3,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,0,1,5.5,1,0,,1,0,86.24,18.67
+V0432,2026-04-07,10,3,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Click & collect,1,0,0,5.4,,0,,1,0,109.12,22.01
+V0433,2026-04-08,10,3,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Click & collect,1,0,1,4.4,,1,1,1,0,40.3,6.87
+V0434,2026-04-08,10,3,Pilot outlets,George Town,George Town,Young families,Staffed lane,0,0,1,4.8,,0,,1,1,105.53,22.02
+V0435,2026-04-08,10,3,Pilot outlets,Ipoh,Ipoh,Working professionals,Scan & go (app),0,0,1,12.7,1,0,,1,0,100.43,21.89
+V0436,2026-04-08,10,3,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,0,8.2,,0,,1,1,30.15,5.43
+V0437,2026-04-09,10,3,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,0,0,1,2.6,,0,,1,0,23.85,4.05
+V0438,2026-04-10,10,3,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Click & collect,0,0,1,3.1,,0,,1,0,42.61,7.37
+V0439,2026-04-10,10,3,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Self-checkout kiosk,0,0,0,5.7,1,1,1,1,1,84.98,18.4
+V0440,2026-04-11,10,3,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Scan & go (app),1,0,1,5.3,1,0,,1,1,94.8,20.66
+V0441,2026-04-11,10,3,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,7.2,,0,,0,0,98.91,20.56
+V0442,2026-04-11,10,3,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,1,1,0,13.2,,0,,0,0,117.64,24.68
+V0443,2026-04-12,10,3,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,1,3.6,,0,,0,1,41.32,7.89
+V0444,2026-04-12,10,3,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,0,0,1,5.8,1,0,,1,0,74.78,16.15
+V0445,2026-04-12,10,3,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,0,1,3.1,1,0,,1,1,55.49,11.91
+V0446,2026-04-12,10,3,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,4.0,,0,,0,1,68.91,13.96
+V0447,2026-04-12,10,3,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,1,1,7.9,1,1,1,1,0,120.2,26.14
+V0448,2026-04-12,10,3,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,0,7.1,,0,,1,0,34.35,6.36
+V0449,2026-04-12,10,3,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,8.6,,0,,1,1,134.42,28.37
+V0450,2026-04-13,11,3,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,0,0,0,7.1,,0,,0,0,26.76,4.69
+V0451,2026-04-13,11,3,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,1,0,0,2.9,,0,,1,0,76.61,15.65
+V0452,2026-04-13,11,3,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,9.9,,0,,1,0,32.73,6.0
+V0453,2026-04-13,11,3,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Click & collect,1,1,0,3.4,,0,,1,1,54.76,10.05
+V0454,2026-04-13,11,3,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Self-checkout kiosk,0,0,0,3.1,1,0,,0,0,53.95,11.57
+V0455,2026-04-14,11,3,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,0,0,0,17.5,,0,,1,1,69.48,14.09
+V0456,2026-04-14,11,3,Pilot outlets,George Town,George Town,Working professionals,Scan & go (app),1,0,1,3.3,1,0,,1,0,65.35,14.18
+V0457,2026-04-14,11,3,Pilot outlets,Ipoh,Ipoh,Working professionals,Staffed lane,1,1,0,5.3,,1,1,0,1,58.32,11.63
+V0458,2026-04-14,11,3,Pilot outlets,Ipoh,Ipoh,University students,Self-checkout kiosk,1,0,0,19.3,1,0,,1,0,23.76,4.93
+V0459,2026-04-14,11,3,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,9.6,,1,0,1,0,38.92,7.36
+V0460,2026-04-15,11,3,Pilot outlets,Cheras,Cheras,Older shoppers,Staffed lane,0,0,0,17.1,,1,1,0,0,62.61,12.57
+V0461,2026-04-15,11,3,Pilot outlets,Cheras,Cheras,Working professionals,Self-checkout kiosk,1,0,1,1.8,1,1,1,0,0,67.03,14.45
+V0462,2026-04-15,11,3,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Scan & go (app),1,0,1,5.2,1,0,,1,1,27.04,5.75
+V0463,2026-04-15,11,3,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Scan & go (app),0,0,0,2.3,1,0,,1,0,61.97,13.43
+V0464,2026-04-15,11,3,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Click & collect,1,0,1,4.0,,1,1,1,0,59.77,11.15
+V0465,2026-04-15,11,3,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,10.9,,0,,1,1,64.64,13.02
+V0466,2026-04-16,11,3,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,0,0,0,6.8,1,1,1,1,0,109.74,23.84
+V0467,2026-04-16,11,3,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Staffed lane,1,0,1,4.6,,0,,0,1,75.09,15.32
+V0468,2026-04-16,11,3,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,12.5,,0,,1,0,68.33,13.83
+V0469,2026-04-17,11,3,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,1,1,1,6.0,,0,,1,1,58.8,11.74
+V0470,2026-04-17,11,3,Pilot outlets,Ipoh,Ipoh,Young families,Self-checkout kiosk,0,0,0,3.8,1,0,,0,1,129.58,28.21
+V0471,2026-04-17,11,3,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,0,6.3,,0,,1,1,55.86,11.09
+V0472,2026-04-17,11,3,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,1,0,0,10.0,,0,,1,0,53.42,10.55
+V0473,2026-04-19,11,3,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,1,0,0,5.0,,0,,1,0,50.2,9.84
+V0474,2026-04-19,11,3,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,1,1,1.9,1,0,,1,0,49.73,10.64
+V0475,2026-04-19,11,3,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Scan & go (app),1,0,1,4.8,1,0,,1,1,114.78,25.05
+V0476,2026-04-19,11,3,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,1,5.6,,0,,1,0,80.78,16.57
+V0477,2026-04-19,11,3,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,0,4.2,,0,,1,0,54.32,10.75
+V0478,2026-04-20,12,3,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,4.6,,0,,1,1,69.61,14.11
+V0479,2026-04-21,12,3,Pilot outlets,George Town,George Town,Gen Z & millennials,Click & collect,1,0,1,3.3,,0,,0,1,81.8,16.0
+V0480,2026-04-21,12,3,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,1,3.0,,0,,1,0,59.84,11.96
+V0481,2026-04-22,12,3,Pilot outlets,Cheras,Cheras,Value-conscious households,Click & collect,0,0,1,5.6,,0,,1,0,127.83,26.12
+V0482,2026-04-22,12,3,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,1,6.6,,0,,1,0,48.07,9.38
+V0483,2026-04-23,12,3,Pilot outlets,George Town,George Town,Value-conscious households,Scan & go (app),0,0,1,6.5,0,0,,1,1,74.03,16.09
+V0484,2026-04-23,12,3,Pilot outlets,Johor Bahru,Johor Bahru,University students,Self-checkout kiosk,1,0,0,4.7,1,1,1,1,1,25.59,5.33
+V0485,2026-04-23,12,3,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Scan & go (app),1,0,1,12.7,1,0,,1,1,69.49,15.09
+V0486,2026-04-23,12,3,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Self-checkout kiosk,1,0,1,4.3,1,0,,1,0,63.98,13.78
+V0487,2026-04-23,12,3,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,1,0,0,12.4,,0,,0,0,47.37,9.22
+V0488,2026-04-24,12,3,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,0,0,0,2.6,0,0,,1,0,59.6,12.81
+V0489,2026-04-25,12,3,Pilot outlets,Cheras,Cheras,Young families,Click & collect,1,0,0,2.5,,1,1,1,1,195.49,41.01
+V0490,2026-04-25,12,3,Pilot outlets,George Town,George Town,University students,Self-checkout kiosk,1,0,1,5.8,1,0,,1,0,48.55,10.38
+V0491,2026-04-25,12,3,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Self-checkout kiosk,1,0,0,9.2,1,0,,0,0,44.33,9.45
+V0492,2026-04-25,12,3,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,1,0,1,12.7,,0,,1,1,126.45,26.62
+V0493,2026-04-27,13,4,Pilot outlets,Cheras,Cheras,University students,Self-checkout kiosk,1,0,0,5.8,1,0,,1,0,27.08,5.66
+V0494,2026-04-27,13,4,Pilot outlets,George Town,George Town,Older shoppers,Click & collect,0,0,0,5.4,,0,,1,0,36.89,6.12
+V0495,2026-04-27,13,4,Pilot outlets,George Town,George Town,Young families,Self-checkout kiosk,0,0,0,2.6,1,0,,1,0,85.0,18.4
+V0496,2026-04-27,13,4,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,0,0,0,10.0,1,0,,1,0,31.59,6.65
+V0497,2026-04-27,13,4,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Scan & go (app),0,0,1,3.0,1,0,,1,1,73.82,16.04
+V0498,2026-04-27,13,4,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,1,0,0,1.1,,0,,0,0,50.4,9.89
+V0499,2026-04-28,13,4,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,1,0,0,6.5,,0,,1,0,54.29,10.74
+V0500,2026-04-28,13,4,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,1,1,1,5.0,,0,,1,1,66.72,13.48
+V0501,2026-04-28,13,4,Pilot outlets,Ipoh,Ipoh,Young families,Staffed lane,1,0,1,8.4,,0,,1,0,80.61,16.53
+V0502,2026-04-28,13,4,Comparison outlets,Kepong,Cheras,University students,Staffed lane,1,0,1,4.0,,0,,1,1,26.67,4.67
+V0503,2026-04-28,13,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Self-checkout kiosk,1,1,1,9.3,1,0,,1,1,37.97,8.05
+V0504,2026-04-28,13,4,Comparison outlets,Skudai,Johor Bahru,Young families,Staffed lane,0,0,1,5.9,,0,,0,1,105.74,22.06
+V0505,2026-04-28,13,4,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,0,9.5,,1,0,1,1,63.37,12.74
+V0506,2026-04-28,13,4,Comparison outlets,Skudai,Johor Bahru,Young families,Staffed lane,0,0,0,10.5,,1,1,1,0,206.36,44.2
+V0507,2026-04-28,13,4,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,1,5.5,,0,,0,1,59.53,11.9
+V0508,2026-04-29,13,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Self-checkout kiosk,0,0,1,4.0,1,0,,0,1,65.6,14.13
+V0509,2026-04-30,13,4,Pilot outlets,Cheras,Cheras,Working professionals,Scan & go (app),0,0,0,2.0,1,0,,1,1,73.4,15.95
+V0510,2026-04-30,13,4,Pilot outlets,George Town,George Town,Older shoppers,Staffed lane,0,0,0,12.6,,0,,0,1,51.01,10.02
+V0511,2026-04-30,13,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Click & collect,1,1,0,2.8,,0,,1,0,54.74,10.04
+V0512,2026-05-01,13,4,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,1,0,1,5.2,,0,,1,0,83.49,16.37
+V0513,2026-05-01,13,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Staffed lane,1,1,0,7.3,,0,,1,0,98.53,20.48
+V0514,2026-05-01,13,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,0,3.6,,0,,1,1,104.48,21.79
+V0515,2026-05-02,13,4,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,0,3.8,,1,1,1,0,46.24,8.97
+V0516,2026-05-03,13,4,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,1,0,0,4.5,,1,1,0,1,78.16,16.0
+V0517,2026-05-03,13,4,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,0,5.6,,0,,1,0,91.5,18.93
+V0518,2026-05-04,14,4,Pilot outlets,Cheras,Cheras,Young families,Click & collect,0,0,1,5.1,,0,,0,0,96.16,19.16
+V0519,2026-05-04,14,4,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,0,0,0,2.3,,0,,1,1,52.04,9.45
+V0520,2026-05-04,14,4,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Self-checkout kiosk,1,1,0,2.5,0,0,,1,0,59.29,12.74
+V0521,2026-05-04,14,4,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,0,5.5,,0,,1,1,97.77,20.31
+V0522,2026-05-05,14,4,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,0,0,0,11.0,,0,,1,0,34.27,6.34
+V0523,2026-05-05,14,4,Pilot outlets,Petaling Jaya,Petaling Jaya,University students,Scan & go (app),1,0,0,6.4,1,0,,1,1,50.23,10.85
+V0524,2026-05-06,14,4,Pilot outlets,Cheras,Cheras,Older shoppers,Self-checkout kiosk,0,0,0,6.0,0,0,,1,0,116.92,25.42
+V0525,2026-05-06,14,4,Pilot outlets,George Town,George Town,Young families,Scan & go (app),1,0,1,5.1,0,0,,0,1,139.38,30.46
+V0526,2026-05-06,14,4,Pilot outlets,George Town,George Town,University students,Self-checkout kiosk,1,0,0,4.0,1,1,1,1,1,38.08,8.08
+V0527,2026-05-07,14,4,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,0,0,0,3.3,,0,,0,0,114.61,24.01
+V0528,2026-05-08,14,4,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,0,21.4,,0,,1,0,94.61,19.61
+V0529,2026-05-08,14,4,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,1,0,0,10.2,,0,,1,0,104.44,21.78
+V0530,2026-05-08,14,4,Pilot outlets,George Town,George Town,Older shoppers,Staffed lane,0,0,1,5.6,,1,0,1,0,81.86,16.81
+V0531,2026-05-08,14,4,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,3.5,,0,,1,0,77.55,15.86
+V0532,2026-05-09,14,4,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Scan & go (app),1,0,0,1.8,1,0,,0,0,77.65,16.88
+V0533,2026-05-10,14,4,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,0,0,1,2.4,,1,0,1,0,40.54,7.72
+V0534,2026-05-11,15,4,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,1,2.3,,0,,1,0,62.53,12.56
+V0535,2026-05-11,15,4,Comparison outlets,Subang Jaya,Petaling Jaya,University students,Staffed lane,0,0,1,8.0,,0,,1,0,49.27,9.64
+V0536,2026-05-11,15,4,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,7.3,,1,1,1,0,51.0,10.02
+V0537,2026-05-12,15,4,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,1,10.8,,0,,1,0,85.18,17.54
+V0538,2026-05-12,15,4,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,1,3.7,,0,,0,0,135.3,28.57
+V0539,2026-05-12,15,4,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,0,7.8,,0,,0,0,124.58,26.21
+V0540,2026-05-13,15,4,Pilot outlets,Cheras,Cheras,Young families,Click & collect,0,0,1,2.8,,0,,1,1,58.71,10.92
+V0541,2026-05-13,15,4,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Staffed lane,0,0,1,2.1,,1,1,1,1,114.25,23.94
+V0542,2026-05-13,15,4,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,1,0,1,1.4,,0,,0,0,33.39,5.35
+V0543,2026-05-13,15,4,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,0,0,0,11.7,,1,0,1,1,41.93,8.02
+V0544,2026-05-13,15,4,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,1.5,,0,,1,1,66.47,13.42
+V0545,2026-05-14,15,4,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,1,1,1,7.6,,0,,1,1,71.01,14.42
+V0546,2026-05-14,15,4,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,1,1,1,19.4,0,0,,0,1,42.63,9.08
+V0547,2026-05-14,15,4,Pilot outlets,George Town,George Town,Value-conscious households,Click & collect,1,1,1,2.3,,0,,0,0,228.33,48.23
+V0548,2026-05-14,15,4,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Staffed lane,1,0,0,7.9,,0,,0,0,37.12,6.97
+V0549,2026-05-14,15,4,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,0,14.1,,0,,1,0,67.9,13.74
+V0550,2026-05-14,15,4,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,0,7.3,,1,1,0,0,77.43,15.83
+V0551,2026-05-15,15,4,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Self-checkout kiosk,0,0,1,5.7,1,1,1,1,1,48.49,10.37
+V0552,2026-05-15,15,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Self-checkout kiosk,0,0,0,6.0,1,0,,1,0,85.83,18.58
+V0553,2026-05-15,15,4,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,0,0,0,4.7,,0,,1,1,61.02,12.22
+V0554,2026-05-16,15,4,Pilot outlets,Cheras,Cheras,Working professionals,Self-checkout kiosk,1,0,1,5.9,1,0,,1,0,44.79,9.55
+V0555,2026-05-16,15,4,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,1,0,1,5.6,,0,,0,1,42.23,8.09
+V0556,2026-05-16,15,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,0,0,1,8.0,1,0,,1,1,79.34,17.15
+V0557,2026-05-16,15,4,Comparison outlets,Skudai,Johor Bahru,Young families,Staffed lane,1,0,1,4.9,,0,,1,1,94.76,19.65
+V0558,2026-05-16,15,4,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,0,0,1,2.4,,0,,0,1,44.33,8.55
+V0559,2026-05-17,15,4,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,0,0,0,3.9,1,0,,1,0,63.09,13.58
+V0560,2026-05-17,15,4,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,0,1,8.1,1,0,,1,1,36.59,7.75
+V0561,2026-05-17,15,4,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,2.9,,0,,0,1,81.82,16.8
+V0562,2026-05-18,16,4,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,1,0,0,6.5,,0,,0,0,24.72,4.24
+V0563,2026-05-18,16,4,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,0,3.4,,0,,1,0,48.27,9.42
+V0564,2026-05-18,16,4,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,0,6.4,,0,,1,1,102.06,21.25
+V0565,2026-05-19,16,4,Pilot outlets,George Town,George Town,Gen Z & millennials,Staffed lane,1,1,0,10.5,,0,,1,0,42.71,8.2
+V0566,2026-05-19,16,4,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,1,4.7,,0,,1,1,58.15,11.59
+V0567,2026-05-19,16,4,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,1,12.8,,0,,0,0,54.75,10.85
+V0568,2026-05-19,16,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,3.2,,1,1,1,1,246.88,53.11
+V0569,2026-05-19,16,4,Pilot outlets,Petaling Jaya,Petaling Jaya,University students,Scan & go (app),0,0,1,3.0,1,0,,0,0,31.27,6.68
+V0570,2026-05-19,16,4,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,0,0,1,4.7,,0,,0,1,31.86,5.81
+V0571,2026-05-20,16,4,Pilot outlets,Cheras,Cheras,Working professionals,Click & collect,1,1,0,2.3,,0,,1,0,100.96,20.21
+V0572,2026-05-20,16,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Self-checkout kiosk,1,0,1,2.5,1,1,1,1,1,52.05,11.15
+V0573,2026-05-20,16,4,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,1,0,0,7.9,,0,,1,1,74.84,15.26
+V0574,2026-05-21,16,4,Pilot outlets,George Town,George Town,Young families,Self-checkout kiosk,0,0,0,8.5,1,0,,1,0,50.34,10.77
+V0575,2026-05-21,16,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Staffed lane,1,1,1,1.1,,0,,0,0,76.16,15.56
+V0576,2026-05-23,16,4,Pilot outlets,George Town,George Town,University students,Scan & go (app),0,0,1,6.6,1,0,,1,0,20.4,4.29
+V0577,2026-05-24,16,4,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,0,0,0,10.2,,0,,1,0,86.47,17.82
+V0578,2026-05-24,16,4,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Self-checkout kiosk,0,0,0,4.8,1,0,,1,1,46.58,9.95
+V0579,2026-05-24,16,4,Comparison outlets,Skudai,Johor Bahru,Young families,Staffed lane,0,0,0,2.7,,0,,0,0,74.63,15.22
+V0580,2026-05-25,17,5,Pilot outlets,Cheras,Cheras,Working professionals,Scan & go (app),0,0,1,6.9,0,0,,0,1,59.35,12.86
+V0581,2026-05-25,17,5,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,0,7.3,,1,1,0,0,47.25,9.2
+V0582,2026-05-25,17,5,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Staffed lane,1,0,1,10.3,,1,1,0,1,110.1,23.02
+V0583,2026-05-26,17,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Click & collect,1,0,0,2.2,,0,,0,0,44.11,7.7
+V0584,2026-05-26,17,5,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,0,10.0,,0,,1,1,48.3,9.43
+V0585,2026-05-26,17,5,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,0,0,0,6.5,,0,,1,0,71.2,14.46
+V0586,2026-05-27,17,5,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Scan & go (app),1,1,0,3.0,1,0,,1,0,31.92,6.82
+V0587,2026-05-27,17,5,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,1,12.3,,0,,0,0,94.86,19.67
+V0588,2026-05-28,17,5,Pilot outlets,George Town,George Town,Working professionals,Click & collect,1,0,0,2.6,,1,1,1,0,72.37,13.92
+V0589,2026-05-28,17,5,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,1,1,6.0,1,0,,1,1,97.02,21.04
+V0590,2026-05-28,17,5,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,1,3.2,,0,,0,0,112.6,23.57
+V0591,2026-05-29,17,5,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,0,0,0,4.8,,0,,0,1,145.56,30.82
+V0592,2026-05-29,17,5,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,1,0,1,7.2,,0,,1,0,76.89,15.72
+V0593,2026-05-30,17,5,Pilot outlets,Cheras,Cheras,Working professionals,Self-checkout kiosk,1,0,0,3.4,1,0,,1,0,84.42,18.27
+V0594,2026-05-30,17,5,Pilot outlets,George Town,George Town,Young families,Self-checkout kiosk,1,1,1,4.0,1,0,,1,1,101.65,22.06
+V0595,2026-05-30,17,5,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,1,5.8,,0,,1,0,122.14,25.67
+V0596,2026-05-30,17,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),1,0,1,6.7,1,0,,1,0,68.22,14.81
+V0597,2026-05-30,17,5,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,1,0,0,24.8,,1,1,0,0,55.73,11.06
+V0598,2026-05-31,17,5,Pilot outlets,Cheras,Cheras,Value-conscious households,Click & collect,1,0,0,0.8,,0,,1,1,50.24,9.05
+V0599,2026-05-31,17,5,Pilot outlets,Johor Bahru,Johor Bahru,University students,Scan & go (app),1,1,1,8.3,1,0,,0,0,42.91,9.24
+V0600,2026-05-31,17,5,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Click & collect,1,0,1,4.8,,0,,1,1,61.53,11.54
+V0601,2026-06-01,18,5,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Staffed lane,1,1,0,3.5,,0,,0,1,67.57,13.67
+V0602,2026-06-01,18,5,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Click & collect,1,1,0,3.5,,0,,1,0,67.34,12.81
+V0603,2026-06-01,18,5,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Scan & go (app),0,0,1,4.1,1,1,1,1,0,101.65,22.16
+V0604,2026-06-01,18,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Staffed lane,1,0,0,11.3,,0,,0,0,126.55,26.64
+V0605,2026-06-01,18,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Self-checkout kiosk,0,0,1,4.8,1,0,,1,1,78.92,17.06
+V0606,2026-06-02,18,5,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,1,1,0,2.6,1,0,,0,0,136.52,29.73
+V0607,2026-06-02,18,5,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Click & collect,1,0,0,0.3,,0,,0,1,53.27,9.72
+V0608,2026-06-02,18,5,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,5.6,,1,0,1,1,36.8,6.9
+V0609,2026-06-02,18,5,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,1,1,1,4.7,,1,0,1,0,81.12,16.65
+V0610,2026-06-03,18,5,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,0,3.7,,1,1,1,0,105.83,22.08
+V0611,2026-06-03,18,5,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,1,0,0,11.4,,0,,1,1,82.88,17.03
+V0612,2026-06-04,18,5,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),0,0,1,10.1,1,0,,1,0,54.0,11.68
+V0613,2026-06-04,18,5,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,0,0,0,6.7,,0,,1,1,84.13,17.31
+V0614,2026-06-04,18,5,Pilot outlets,Cheras,Cheras,Older shoppers,Scan & go (app),0,0,1,3.3,1,0,,1,1,78.88,17.15
+V0615,2026-06-05,18,5,Pilot outlets,Ipoh,Ipoh,University students,Staffed lane,0,0,1,8.2,,1,1,1,1,53.85,10.65
+V0616,2026-06-05,18,5,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Self-checkout kiosk,0,0,0,5.1,0,0,,0,0,71.9,15.52
+V0617,2026-06-05,18,5,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,1,1,1,3.3,,1,1,1,0,57.5,11.45
+V0618,2026-06-05,18,5,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,1,0,0,4.5,,0,,1,0,56.13,11.15
+V0619,2026-06-06,18,5,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,0,7.0,,1,0,1,1,63.04,12.67
+V0620,2026-06-06,18,5,Pilot outlets,Johor Bahru,Johor Bahru,University students,Self-checkout kiosk,1,0,1,6.4,1,0,,1,0,34.45,7.28
+V0621,2026-06-07,18,5,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Staffed lane,0,0,1,12.0,,0,,0,0,95.76,19.87
+V0622,2026-06-07,18,5,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Click & collect,0,0,0,2.7,,0,,1,0,64.68,12.23
+V0623,2026-06-08,19,5,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,1,0,1,13.9,0,1,1,1,0,118.74,25.82
+V0624,2026-06-08,19,5,Pilot outlets,Ipoh,Ipoh,Young families,Staffed lane,0,0,0,2.8,,0,,1,0,114.6,24.01
+V0625,2026-06-08,19,5,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,1,1,0,10.3,,0,,0,0,101.6,21.15
+V0626,2026-06-08,19,5,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,1,5.1,,1,1,1,0,50.23,9.85
+V0627,2026-06-09,19,5,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,1,1,1,3.0,,0,,0,0,38.1,7.18
+V0628,2026-06-09,19,5,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Self-checkout kiosk,1,0,0,4.9,1,0,,1,1,59.74,12.84
+V0629,2026-06-09,19,5,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Click & collect,0,0,0,8.1,,0,,1,0,51.79,9.39
+V0630,2026-06-09,19,5,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,0,0,0,7.6,,0,,0,1,94.64,19.62
+V0631,2026-06-09,19,5,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,1,0,1,2.0,,0,,0,0,24.43,4.17
+V0632,2026-06-10,19,5,Pilot outlets,Ipoh,Ipoh,Young families,Staffed lane,1,1,1,6.9,,1,1,0,1,70.46,14.3
+V0633,2026-06-10,19,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Click & collect,0,0,0,9.1,,0,,1,0,53.24,9.71
+V0634,2026-06-10,19,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Click & collect,1,0,0,2.8,,0,,0,0,74.45,14.38
+V0635,2026-06-11,19,5,Pilot outlets,George Town,George Town,Young families,Click & collect,0,0,0,0.9,,1,1,1,0,81.1,15.84
+V0636,2026-06-11,19,5,Pilot outlets,George Town,George Town,Gen Z & millennials,Staffed lane,0,0,1,4.6,,1,1,0,0,69.87,14.17
+V0637,2026-06-11,19,5,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Staffed lane,1,1,1,4.9,,0,,1,0,85.77,17.67
+V0638,2026-06-11,19,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Click & collect,1,0,0,2.1,,0,,1,0,35.56,5.82
+V0639,2026-06-11,19,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Self-checkout kiosk,0,0,1,2.5,1,1,1,0,1,87.88,19.03
+V0640,2026-06-12,19,5,Comparison outlets,Skudai,Johor Bahru,University students,Staffed lane,0,0,1,2.4,,0,,1,1,33.55,6.18
+V0641,2026-06-12,19,5,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,6.6,,0,,1,1,90.51,18.71
+V0642,2026-06-13,19,5,Pilot outlets,Ipoh,Ipoh,University students,Click & collect,1,1,0,2.2,,0,,1,0,32.35,5.12
+V0643,2026-06-13,19,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Scan & go (app),0,0,1,11.2,1,0,,1,1,46.41,10.01
+V0644,2026-06-13,19,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,1,1,0,7.4,,0,,1,0,129.01,27.18
+V0645,2026-06-13,19,5,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,0,4.7,,0,,1,1,71.43,14.51
+V0646,2026-06-15,20,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,0,0,1,1.4,1,0,,1,1,103.83,22.54
+V0647,2026-06-15,20,5,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,1,0,0,10.8,,0,,0,1,48.07,9.38
+V0648,2026-06-16,20,5,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,1,2.8,,1,1,0,1,89.37,18.46
+V0649,2026-06-16,20,5,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,0,7.8,,1,1,1,1,70.56,14.32
+V0650,2026-06-16,20,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Scan & go (app),1,0,0,4.3,1,0,,1,0,87.4,19.03
+V0651,2026-06-17,20,5,Pilot outlets,George Town,George Town,Working professionals,Click & collect,0,0,1,1.7,,0,,1,1,58.42,10.85
+V0652,2026-06-18,20,5,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Click & collect,0,0,1,2.1,,1,1,1,0,63.46,11.96
+V0653,2026-06-18,20,5,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Staffed lane,1,0,1,5.3,,1,1,0,1,86.27,17.78
+V0654,2026-06-18,20,5,Comparison outlets,Kepong,Cheras,University students,Staffed lane,0,0,0,17.3,,0,,0,0,65.89,13.3
+V0655,2026-06-19,20,5,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,0,5.9,,0,,1,1,56.43,11.21
+V0656,2026-06-19,20,5,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Scan & go (app),1,1,0,11.1,1,0,,1,1,50.77,10.97
+V0657,2026-06-19,20,5,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Staffed lane,1,0,1,5.4,,0,,1,0,84.09,17.3
+V0658,2026-06-19,20,5,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,1,4.9,,0,,1,0,78.53,16.08
+V0659,2026-06-20,20,5,Pilot outlets,George Town,George Town,Value-conscious households,Click & collect,0,0,0,3.9,,0,,1,1,67.45,12.84
+V0660,2026-06-20,20,5,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Scan & go (app),0,0,0,7.2,1,0,,0,1,44.71,9.64
+V0661,2026-06-20,20,5,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Staffed lane,1,0,1,2.8,,0,,1,1,146.4,31.01
+V0662,2026-06-20,20,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,16.6,,0,,1,1,142.93,30.24
+V0663,2026-06-21,20,5,Pilot outlets,Johor Bahru,Johor Bahru,University students,Self-checkout kiosk,0,0,0,2.9,1,0,,1,1,59.45,12.78
+V0664,2026-06-21,20,5,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Scan & go (app),1,0,1,2.5,1,0,,1,1,59.21,12.83
+V0665,2026-06-22,21,6,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Self-checkout kiosk,0,0,0,3.1,1,0,,1,1,68.08,14.68
+V0666,2026-06-22,21,6,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,0,0,1,9.5,,0,,1,1,24.6,4.21
+V0667,2026-06-23,21,6,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,0,0,1,2.6,,0,,1,0,108.43,22.65
+V0668,2026-06-23,21,6,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,0,8.5,,1,1,1,0,42.12,8.07
+V0669,2026-06-24,21,6,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Click & collect,0,0,0,1.9,,0,,1,0,69.22,13.23
+V0670,2026-06-24,21,6,Pilot outlets,Johor Bahru,Johor Bahru,University students,Scan & go (app),1,0,1,3.1,1,0,,1,0,23.71,5.02
+V0671,2026-06-25,21,6,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Self-checkout kiosk,0,0,0,3.1,1,0,,1,0,97.41,21.13
+V0672,2026-06-25,21,6,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,0,3.3,,0,,0,1,47.98,9.36
+V0673,2026-06-26,21,6,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,1,7.9,,0,,1,1,54.17,10.72
+V0674,2026-06-26,21,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),1,1,0,4.1,1,0,,1,0,55.02,11.9
+V0675,2026-06-27,21,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,8.5,,0,,0,0,32.68,5.99
+V0676,2026-06-28,21,6,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,1,18.0,,0,,1,0,25.86,4.49
+V0677,2026-06-28,21,6,Comparison outlets,Bayan Lepas,George Town,Young families,Staffed lane,0,0,0,6.9,,1,1,1,1,65.2,13.14
+V0678,2026-06-28,21,6,Pilot outlets,George Town,George Town,Value-conscious households,Self-checkout kiosk,1,0,1,3.0,1,1,1,1,0,112.99,24.56
+V0679,2026-06-28,21,6,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Click & collect,1,0,1,3.4,,0,,1,0,30.3,4.67
+V0680,2026-06-28,21,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Staffed lane,1,1,1,3.9,,1,0,1,1,67.19,13.58
+V0681,2026-06-28,21,6,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,0,9.1,,0,,1,0,71.35,14.5
+V0682,2026-06-29,22,6,Pilot outlets,Cheras,Cheras,Working professionals,Click & collect,0,0,1,3.7,,0,,1,1,53.31,9.73
+V0683,2026-06-29,22,6,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,0,4.3,,0,,1,1,44.52,8.59
+V0684,2026-06-30,22,6,Pilot outlets,Cheras,Cheras,Working professionals,Staffed lane,1,0,0,5.0,,1,1,1,0,32.57,5.97
+V0685,2026-06-30,22,6,Pilot outlets,George Town,George Town,University students,Click & collect,1,1,1,1.8,,0,,0,0,34.94,5.69
+V0686,2026-06-30,22,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,5.4,,0,,0,0,80.01,16.4
+V0687,2026-07-01,22,6,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,0,5.4,,0,,1,0,47.9,9.34
+V0688,2026-07-01,22,6,Pilot outlets,Cheras,Cheras,Young families,Click & collect,0,0,0,3.3,,0,,1,1,74.02,14.28
+V0689,2026-07-02,22,6,Comparison outlets,Skudai,Johor Bahru,University students,Staffed lane,0,0,0,6.5,,0,,1,0,60.8,12.18
+V0690,2026-07-03,22,6,Pilot outlets,George Town,George Town,University students,Scan & go (app),1,0,0,5.1,0,0,,1,1,61.41,13.31
+V0691,2026-07-03,22,6,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,0,0,2.7,1,0,,1,1,56.31,12.09
+V0692,2026-07-03,22,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,1,1,0,5.3,1,1,1,1,0,64.51,13.89
+V0693,2026-07-03,22,6,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,1,3.1,,1,1,1,1,80.52,16.51
+V0694,2026-07-04,22,6,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,1,0,0,8.5,,0,,0,0,71.79,14.59
+V0695,2026-07-04,22,6,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,0,5.5,,0,,1,0,55.22,10.95
+V0696,2026-07-04,22,6,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Scan & go (app),1,1,1,5.4,1,0,,1,1,116.99,25.54
+V0697,2026-07-04,22,6,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,0,12.3,,1,1,1,0,121.51,25.53
+V0698,2026-07-05,22,6,Pilot outlets,George Town,George Town,University students,Self-checkout kiosk,1,0,1,4.7,1,0,,1,0,43.74,9.32
+V0699,2026-07-06,23,6,Pilot outlets,George Town,George Town,Working professionals,Scan & go (app),1,0,0,5.0,1,0,,1,0,97.81,21.32
+V0700,2026-07-06,23,6,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Self-checkout kiosk,1,0,1,7.8,1,0,,1,1,43.8,9.34
+V0701,2026-07-06,23,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,1,6.4,,0,,1,1,70.64,14.34
+V0702,2026-07-06,23,6,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,1,1,0,6.5,,1,0,1,0,110.09,23.02
+V0703,2026-07-07,23,6,Pilot outlets,George Town,George Town,Gen Z & millennials,Scan & go (app),1,0,1,4.6,1,0,,1,0,102.09,22.26
+V0704,2026-07-07,23,6,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,0,4.0,,0,,1,1,67.87,13.73
+V0705,2026-07-08,23,6,Pilot outlets,Cheras,Cheras,Working professionals,Scan & go (app),1,1,1,0.5,1,0,,0,1,67.39,14.63
+V0706,2026-07-08,23,6,Pilot outlets,George Town,George Town,University students,Self-checkout kiosk,0,0,1,11.4,1,0,,1,0,26.95,5.63
+V0707,2026-07-08,23,6,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,1,6.6,,0,,1,1,73.11,14.88
+V0708,2026-07-08,23,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),1,0,1,5.5,1,0,,1,1,65.97,14.31
+V0709,2026-07-09,23,6,Pilot outlets,Cheras,Cheras,Older shoppers,Self-checkout kiosk,1,0,0,8.5,1,1,1,0,0,49.03,10.49
+V0710,2026-07-09,23,6,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,0,0,1,9.8,,1,1,1,0,105.21,21.95
+V0711,2026-07-11,23,6,Pilot outlets,Cheras,Cheras,Young families,Click & collect,1,0,1,2.2,,0,,0,0,175.35,36.58
+V0712,2026-07-11,23,6,Pilot outlets,George Town,George Town,Young families,Self-checkout kiosk,1,0,1,5.7,1,0,,0,1,131.58,28.65
+V0713,2026-07-11,23,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Self-checkout kiosk,1,0,0,2.6,1,0,,0,0,121.7,26.47
+V0714,2026-07-11,23,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Click & collect,0,0,1,2.1,,0,,1,0,65.11,12.32
+V0715,2026-07-13,24,6,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,1,0,0,17.3,,0,,1,0,77.09,15.76
+V0716,2026-07-13,24,6,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,0,0,1,25.2,1,0,,1,1,50.49,10.81
+V0717,2026-07-13,24,6,Pilot outlets,Ipoh,Ipoh,University students,Self-checkout kiosk,1,0,1,4.9,1,0,,0,0,38.57,8.19
+V0718,2026-07-13,24,6,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,0,0,0,18.7,,1,1,0,0,41.47,7.92
+V0719,2026-07-14,24,6,Pilot outlets,Cheras,Cheras,Older shoppers,Self-checkout kiosk,0,0,0,2.9,1,0,,1,0,70.33,15.17
+V0720,2026-07-14,24,6,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Self-checkout kiosk,1,0,0,4.8,1,0,,1,1,95.63,20.74
+V0721,2026-07-14,24,6,Pilot outlets,George Town,George Town,Gen Z & millennials,Scan & go (app),1,1,0,3.8,1,0,,1,0,81.72,17.78
+V0722,2026-07-14,24,6,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,0,1,3.5,1,0,,0,1,63.3,13.63
+V0723,2026-07-15,24,6,Pilot outlets,Ipoh,Ipoh,Older shoppers,Self-checkout kiosk,0,0,0,4.9,0,0,,1,1,108.97,23.67
+V0724,2026-07-15,24,6,Pilot outlets,Ipoh,Ipoh,University students,Self-checkout kiosk,1,0,1,11.9,0,0,,1,1,21.19,4.36
+V0725,2026-07-15,24,6,Pilot outlets,Ipoh,Ipoh,Young families,Click & collect,0,0,0,2.8,,0,,1,0,162.76,33.81
+V0726,2026-07-15,24,6,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,0,2.9,,0,,1,0,44.82,8.66
+V0727,2026-07-15,24,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Self-checkout kiosk,1,1,0,7.6,1,0,,0,0,110.67,24.05
+V0728,2026-07-15,24,6,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,0,2.7,,0,,0,1,65.16,13.14
+V0729,2026-07-16,24,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),0,0,1,2.5,1,0,,1,0,133.9,29.26
+V0730,2026-07-17,24,6,Comparison outlets,Skudai,Johor Bahru,Young families,Staffed lane,0,0,0,7.0,,0,,1,0,120.35,25.28
+V0731,2026-07-17,24,6,Comparison outlets,Subang Jaya,Petaling Jaya,University students,Staffed lane,1,0,0,5.6,,0,,1,0,38.12,7.19
+V0732,2026-07-18,24,6,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Self-checkout kiosk,1,0,1,4.2,1,0,,1,0,72.33,15.61
+V0733,2026-07-18,24,6,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),1,0,0,1.4,1,0,,1,1,83.41,18.15
+V0734,2026-07-18,24,6,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,0,0,0,6.7,,0,,0,1,84.18,17.32
+V0735,2026-07-18,24,6,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,1,0,1,5.9,,0,,1,0,66.95,13.53
+V0736,2026-07-19,24,6,Pilot outlets,Cheras,Cheras,Young families,Self-checkout kiosk,0,0,0,7.5,1,0,,1,1,95.72,20.76
+V0737,2026-07-19,24,6,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,0,5.5,,0,,0,0,65.27,13.16
+V0738,2026-07-19,24,6,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,1,1,1,7.4,,0,,0,0,63.01,12.66
+V0739,2026-07-20,25,7,Pilot outlets,Cheras,Cheras,Young families,Click & collect,1,1,1,6.6,,0,,1,,113.36,22.94
+V0740,2026-07-20,25,7,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Self-checkout kiosk,1,1,1,8.5,1,0,,1,,49.02,10.48
+V0741,2026-07-20,25,7,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,0,0,0,6.1,,1,1,1,,37.85,7.13
+V0742,2026-07-21,25,7,Pilot outlets,George Town,George Town,Young families,Staffed lane,0,0,0,11.3,,0,,1,,70.67,14.35
+V0743,2026-07-21,25,7,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Self-checkout kiosk,0,0,0,6.2,1,0,,1,,90.36,19.58
+V0744,2026-07-21,25,7,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,3.5,,0,,0,,88.56,18.28
+V0745,2026-07-21,25,7,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Scan & go (app),0,0,1,2.8,1,1,1,1,,64.02,13.88
+V0746,2026-07-21,25,7,Comparison outlets,Subang Jaya,Petaling Jaya,Working professionals,Staffed lane,0,0,1,5.0,,0,,1,,61.39,12.31
+V0747,2026-07-21,25,7,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,0,0,0,4.0,,0,,1,,53.38,10.54
+V0748,2026-07-22,25,7,Pilot outlets,George Town,George Town,University students,Self-checkout kiosk,1,1,0,1.6,1,1,1,0,,30.33,6.37
+V0749,2026-07-22,25,7,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Scan & go (app),0,0,0,2.6,1,1,1,0,,75.13,16.33
+V0750,2026-07-22,25,7,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Self-checkout kiosk,0,0,0,9.7,1,0,,1,,35.44,7.5
+V0751,2026-07-22,25,7,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,1,12.3,,0,,1,,48.83,9.54
+V0752,2026-07-22,25,7,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,1,6.7,,0,,1,,108.66,22.71
+V0753,2026-07-23,25,7,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,0,13.8,,0,,1,,76.57,15.65
+V0754,2026-07-23,25,7,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Staffed lane,1,0,0,6.6,,0,,1,,99.4,20.67
+V0755,2026-07-23,25,7,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Click & collect,1,1,1,2.5,,0,,0,,52.12,9.47
+V0756,2026-07-23,25,7,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,0,0,1,8.5,,0,,0,,98.51,20.47
+V0757,2026-07-24,25,7,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Self-checkout kiosk,1,1,1,14.7,1,0,,0,,127.49,27.75
+V0758,2026-07-24,25,7,Pilot outlets,Petaling Jaya,Petaling Jaya,University students,Self-checkout kiosk,1,1,0,4.8,1,1,1,1,,38.32,8.13
+V0759,2026-07-24,25,7,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,8.7,,0,,1,,74.4,15.17
+V0760,2026-07-24,25,7,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,0,4.5,,0,,0,,88.16,18.2
+V0761,2026-07-24,25,7,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,0,11.1,,0,,0,,64.53,13.0
+V0762,2026-07-24,25,7,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,0,5.0,,0,,1,,106.74,22.28
+V0763,2026-07-25,25,7,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Click & collect,0,0,0,3.1,,0,,1,,79.41,15.47
+V0764,2026-07-25,25,7,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,1,0,0,8.4,,1,1,0,,37.4,7.03
+V0765,2026-07-25,25,7,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Scan & go (app),1,1,1,4.0,1,0,,1,,85.4,18.59
+V0766,2026-07-25,25,7,Comparison outlets,Skudai,Johor Bahru,University students,Staffed lane,1,1,1,4.5,,0,,0,,42.23,8.09
+V0767,2026-07-25,25,7,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,0,3.4,,1,0,1,,37.96,7.15
+V0768,2026-07-25,25,7,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,1,6.1,,0,,1,,43.04,8.27
+V0769,2026-07-26,25,7,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,0,0,0,6.3,,0,,1,,39.15,7.41
+V0770,2026-07-26,25,7,Pilot outlets,Cheras,Cheras,Older shoppers,Self-checkout kiosk,0,0,1,7.1,0,1,0,0,,39.88,8.47
+V0771,2026-07-26,25,7,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,0,1,10.3,1,0,,1,,46.53,9.94
+V0772,2026-07-26,25,7,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,0,0,0,2.2,,0,,1,,138.4,29.25
+V0773,2026-07-26,25,7,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,0,5.0,,0,,1,,56.72,11.28
+V0774,2026-07-27,26,7,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,9.4,,0,,1,,150.51,31.91
+V0775,2026-07-27,26,7,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,0,8.9,,0,,1,,42.25,8.1
+V0776,2026-07-28,26,7,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Self-checkout kiosk,1,0,1,3.5,1,1,1,1,,207.92,45.44
+V0777,2026-07-28,26,7,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,4.7,,0,,0,,82.94,17.05
+V0778,2026-07-29,26,7,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,1,6.5,,0,,1,,40.75,7.76
+V0779,2026-07-29,26,7,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,1,0,1,4.2,,0,,1,,51.37,10.1
+V0780,2026-07-30,26,7,Pilot outlets,George Town,George Town,Gen Z & millennials,Scan & go (app),1,0,0,5.4,1,0,,1,,35.24,7.55
+V0781,2026-07-30,26,7,Pilot outlets,Ipoh,Ipoh,Older shoppers,Scan & go (app),0,0,1,8.4,1,1,1,0,,61.46,13.32
+V0782,2026-07-30,26,7,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,0,0,0,8.8,,0,,0,,99.7,20.73
+V0783,2026-07-31,26,7,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,1,1,0,3.1,,0,,1,,66.96,12.73
+V0784,2026-08-01,26,7,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,1,12.1,,0,,1,,85.06,17.51
+V0785,2026-08-01,26,7,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,0,4.2,,0,,0,,77.08,15.76
+V0786,2026-08-02,26,7,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Click & collect,1,1,1,1.0,,0,,1,,60.32,11.27
+V0787,2026-08-03,27,7,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),1,0,0,3.0,1,0,,1,,79.35,17.26
+V0788,2026-08-03,27,7,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,0,3.2,,0,,0,,91.82,19.0
+V0789,2026-08-04,27,7,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,1,1,2.8,1,0,,1,,66.4,14.31
+V0790,2026-08-05,27,7,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,1,4.0,,0,,1,,44.9,8.68
+V0791,2026-08-05,27,7,Pilot outlets,George Town,George Town,University students,Self-checkout kiosk,1,0,1,5.2,1,0,,1,,48.95,10.47
+V0792,2026-08-05,27,7,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,1,1,0,9.3,,0,,0,,59.06,11.79
+V0793,2026-08-05,27,7,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,0,6.5,,0,,1,,49.98,9.8
+V0794,2026-08-05,27,7,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,4.2,,0,,0,,35.33,6.57
+V0795,2026-08-06,27,7,Pilot outlets,George Town,George Town,Young families,Staffed lane,1,0,1,5.0,,0,,1,,116.71,24.48
+V0796,2026-08-06,27,7,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Staffed lane,1,0,1,6.6,,0,,0,,57.57,11.47
+V0797,2026-08-06,27,7,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Click & collect,0,0,0,5.2,,1,1,1,,74.72,14.44
+V0798,2026-08-07,27,7,Pilot outlets,Ipoh,Ipoh,Working professionals,Self-checkout kiosk,0,0,1,7.6,1,0,,1,,79.95,17.29
+V0799,2026-08-07,27,7,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Scan & go (app),1,1,1,3.2,1,0,,1,,44.08,9.5
+V0800,2026-08-07,27,7,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Self-checkout kiosk,0,0,1,2.6,1,0,,1,,193.63,42.3
+V0801,2026-08-07,27,7,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,15.4,,1,1,1,,72.99,14.86
+V0802,2026-08-08,27,7,Pilot outlets,Cheras,Cheras,Value-conscious households,Staffed lane,0,0,1,5.6,,0,,1,,85.5,17.61
+V0803,2026-08-08,27,7,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,0,0,1,11.4,1,1,1,1,,47.8,10.22
+V0804,2026-08-08,27,7,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Staffed lane,1,0,0,12.2,,1,1,1,,72.04,14.65
+V0805,2026-08-08,27,7,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,1,0,1,21.9,,1,1,1,,34.27,6.34
+V0806,2026-08-08,27,7,Comparison outlets,Subang Jaya,Petaling Jaya,University students,Staffed lane,0,0,1,14.4,,0,,0,,21.72,3.58
+V0807,2026-08-09,27,7,Comparison outlets,Bayan Lepas,George Town,University students,Staffed lane,0,0,1,4.5,,0,,1,,56.14,11.15
+V0808,2026-08-09,27,7,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,0,0,0,4.8,,1,1,1,,68.43,13.85
+V0809,2026-08-09,27,7,Comparison outlets,Skudai,Johor Bahru,University students,Staffed lane,0,0,0,9.5,,1,1,1,,26.13,4.55
+V0810,2026-08-09,27,7,Comparison outlets,Subang Jaya,Petaling Jaya,Young families,Staffed lane,0,0,0,11.3,,0,,1,,221.07,47.44
+V0811,2026-08-09,27,7,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,1,3.3,,0,,1,,42.66,8.19
+V0812,2026-08-10,28,7,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Self-checkout kiosk,0,0,1,2.3,1,1,0,0,,62.21,13.39
+V0813,2026-08-10,28,7,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,6.6,,1,1,1,,108.13,22.59
+V0814,2026-08-11,28,7,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,1,1,0,13.9,,0,,1,,66.79,13.49
+V0815,2026-08-11,28,7,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,1,0,0,2.2,,0,,1,,53.06,10.47
+V0816,2026-08-11,28,7,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Self-checkout kiosk,0,0,1,4.3,1,0,,1,,74.74,16.14
+V0817,2026-08-11,28,7,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,1,1,1,27.5,,0,,1,,94.83,19.66
+V0818,2026-08-11,28,7,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,1,0,0,8.7,,0,,0,,58.42,11.65
+V0819,2026-08-12,28,7,Pilot outlets,Ipoh,Ipoh,University students,Self-checkout kiosk,0,0,0,6.8,1,0,,1,,50.09,10.72
+V0820,2026-08-12,28,7,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Self-checkout kiosk,1,0,0,4.9,1,0,,1,,100.23,21.75
+V0821,2026-08-13,28,7,Pilot outlets,Cheras,Cheras,Working professionals,Self-checkout kiosk,1,0,0,2.8,1,0,,1,,81.27,17.58
+V0822,2026-08-13,28,7,Pilot outlets,Ipoh,Ipoh,Older shoppers,Self-checkout kiosk,0,0,0,5.6,1,0,,1,,32.15,6.77
+V0823,2026-08-13,28,7,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Click & collect,1,0,1,0.9,,0,,1,,58.09,10.78
+V0824,2026-08-13,28,7,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,0,8.0,,0,,1,,83.8,17.24
+V0825,2026-08-14,28,7,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,1,0,1,2.0,,1,1,1,,49.84,8.96
+V0826,2026-08-14,28,7,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,1,0,5.2,1,0,,0,,93.77,20.33
+V0827,2026-08-14,28,7,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,1,7.5,,1,1,1,,167.29,35.6
+V0828,2026-08-15,28,7,Pilot outlets,Cheras,Cheras,University students,Self-checkout kiosk,1,1,1,3.7,1,0,,1,,67.5,14.55
+V0829,2026-08-15,28,7,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,1,0,0,5.2,,0,,1,,115.24,24.15
+V0830,2026-08-16,28,7,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,0,0,1,1.1,,0,,1,,21.26,3.48
+V0831,2026-08-17,29,8,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,0,0,0,5.0,,0,,0,,68.78,13.93
+V0832,2026-08-17,29,8,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Staffed lane,1,0,1,5.8,,0,,1,,32.42,5.93
+V0833,2026-08-17,29,8,Pilot outlets,George Town,George Town,Young families,Scan & go (app),0,0,0,2.3,1,0,,0,,93.79,20.43
+V0834,2026-08-17,29,8,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,0,0,1,3.6,1,0,,1,,74.93,16.18
+V0835,2026-08-17,29,8,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Self-checkout kiosk,0,0,1,11.8,1,0,,1,,53.64,11.5
+V0836,2026-08-17,29,8,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Self-checkout kiosk,1,0,1,11.1,1,0,,1,,46.57,9.95
+V0837,2026-08-17,29,8,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,1,1,1,18.2,,0,,0,,54.19,10.72
+V0838,2026-08-18,29,8,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,1,0,1,13.4,,0,,0,,89.26,18.44
+V0839,2026-08-18,29,8,Pilot outlets,George Town,George Town,Young families,Self-checkout kiosk,1,1,1,6.6,1,0,,1,,160.78,35.07
+V0840,2026-08-18,29,8,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,1,0,1,2.5,,0,,0,,54.48,10.79
+V0841,2026-08-18,29,8,Pilot outlets,Johor Bahru,Johor Bahru,University students,Scan & go (app),1,1,0,6.2,1,0,,1,,42.4,9.13
+V0842,2026-08-18,29,8,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,1,1,0,5.4,,0,,1,,88.9,18.36
+V0843,2026-08-20,29,8,Pilot outlets,George Town,George Town,Value-conscious households,Staffed lane,0,0,0,10.9,,0,,1,,86.04,17.73
+V0844,2026-08-20,29,8,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Scan & go (app),0,0,1,1.8,1,0,,1,,90.17,19.64
+V0845,2026-08-20,29,8,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,0,11.5,,0,,0,,71.32,14.49
+V0846,2026-08-20,29,8,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Scan & go (app),1,1,0,4.6,1,0,,1,,112.46,24.54
+V0847,2026-08-20,29,8,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,0,5.9,,0,,1,,104.04,21.69
+V0848,2026-08-20,29,8,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,1,6.7,,0,,1,,32.05,5.85
+V0849,2026-08-20,29,8,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,1,1,0,8.8,,0,,0,,49.14,9.61
+V0850,2026-08-21,29,8,Pilot outlets,Cheras,Cheras,Young families,Scan & go (app),1,0,1,2.4,1,1,1,1,,153.96,33.67
+V0851,2026-08-21,29,8,Pilot outlets,George Town,George Town,Gen Z & millennials,Staffed lane,1,1,1,4.7,,0,,1,,77.16,15.78
+V0852,2026-08-21,29,8,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Self-checkout kiosk,1,0,1,2.9,1,1,1,1,,59.73,12.84
+V0853,2026-08-21,29,8,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,4.1,,1,1,1,,96.75,20.09
+V0854,2026-08-22,29,8,Comparison outlets,Bayan Lepas,George Town,Older shoppers,Staffed lane,0,0,0,4.3,,1,1,0,,90.96,18.81
+V0855,2026-08-22,29,8,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Staffed lane,0,0,1,3.3,,0,,1,,36.77,6.89
+V0856,2026-08-22,29,8,Comparison outlets,Skudai,Johor Bahru,Young families,Staffed lane,0,0,1,9.3,,0,,1,,159.6,33.91
+V0857,2026-08-22,29,8,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,1,0,1,1.4,,0,,1,,61.57,12.35
+V0858,2026-08-23,29,8,Pilot outlets,Cheras,Cheras,Young families,Click & collect,0,0,0,4.1,,0,,1,,91.51,18.13
+V0859,2026-08-23,29,8,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,6.0,,0,,1,,59.13,11.81
+V0860,2026-08-23,29,8,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,1,0,0,2.7,,0,,0,,58.85,11.75
+V0861,2026-08-23,29,8,Comparison outlets,Taiping,Ipoh,Young families,Staffed lane,0,0,0,6.1,,0,,1,,79.41,16.27
+V0862,2026-08-24,30,8,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,1,1,1,2.3,1,0,,0,,53.03,11.37
+V0863,2026-08-24,30,8,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Click & collect,0,0,0,2.0,,0,,0,,70.89,13.6
+V0864,2026-08-24,30,8,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,1,6.9,,0,,0,,64.92,13.08
+V0865,2026-08-24,30,8,Comparison outlets,Subang Jaya,Petaling Jaya,University students,Staffed lane,0,0,0,3.3,,1,1,1,,28.69,5.11
+V0866,2026-08-24,30,8,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,1,1,0,2.5,,0,,0,,76.53,15.64
+V0867,2026-08-25,30,8,Pilot outlets,Cheras,Cheras,Value-conscious households,Self-checkout kiosk,1,1,0,3.6,1,0,,0,,68.83,14.84
+V0868,2026-08-25,30,8,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Self-checkout kiosk,1,1,0,6.7,1,0,,0,,76.5,16.53
+V0869,2026-08-25,30,8,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Click & collect,1,0,0,1.9,,0,,1,,86.41,17.01
+V0870,2026-08-25,30,8,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,0,7.9,,0,,1,,55.1,10.92
+V0871,2026-08-26,30,8,Pilot outlets,George Town,George Town,Young families,Self-checkout kiosk,1,0,0,7.6,1,0,,1,,254.64,55.72
+V0872,2026-08-26,30,8,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,0,0,0,6.9,,1,0,1,,87.71,18.1
+V0873,2026-08-28,30,8,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,1,0,1,1.5,,0,,1,,130.03,27.41
+V0874,2026-08-28,30,8,Comparison outlets,Skudai,Johor Bahru,Older shoppers,Staffed lane,0,0,0,22.5,,1,1,0,,80.58,16.53
+V0875,2026-08-29,30,8,Pilot outlets,Cheras,Cheras,Working professionals,Self-checkout kiosk,0,0,1,5.9,1,0,,1,,50.76,10.87
+V0876,2026-08-29,30,8,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,1,0,7.5,1,0,,1,,138.6,30.19
+V0877,2026-08-30,30,8,Pilot outlets,Cheras,Cheras,Older shoppers,Self-checkout kiosk,0,0,0,4.9,1,0,,1,,91.62,19.86
+V0878,2026-08-31,31,8,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,0,4.5,,0,,1,,45.63,8.84
+V0879,2026-08-31,31,8,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,0,0,2.9,1,0,,1,,61.14,13.15
+V0880,2026-08-31,31,8,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,4.8,,0,,1,,119.61,25.11
+V0881,2026-09-01,31,8,Pilot outlets,Ipoh,Ipoh,Young families,Staffed lane,1,0,1,10.1,,0,,1,,93.08,19.28
+V0882,2026-09-01,31,8,Comparison outlets,Kepong,Cheras,Gen Z & millennials,Staffed lane,0,0,0,4.4,,0,,1,,32.61,5.97
+V0883,2026-09-01,31,8,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Click & collect,0,0,1,5.1,,0,,1,,90.02,17.8
+V0884,2026-09-02,31,8,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Staffed lane,1,0,1,8.3,,1,0,1,,83.17,17.1
+V0885,2026-09-02,31,8,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,10.2,,0,,1,,63.68,12.81
+V0886,2026-09-03,31,8,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,1,1,0,7.1,,0,,1,,71.13,14.45
+V0887,2026-09-03,31,8,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,1,9.7,,0,,1,,60.94,12.21
+V0888,2026-09-04,31,8,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),1,1,0,5.5,1,0,,1,,46.5,10.03
+V0889,2026-09-04,31,8,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,0,3.5,,0,,1,,70.79,14.37
+V0890,2026-09-05,31,8,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Staffed lane,1,1,0,9.9,,0,,0,,126.88,26.71
+V0891,2026-09-05,31,8,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,2.9,,1,1,1,,107.58,22.47
+V0892,2026-09-06,31,8,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,0,4.7,,1,1,1,,49.38,9.66
+V0893,2026-09-07,32,8,Pilot outlets,George Town,George Town,Working professionals,Click & collect,0,0,1,2.7,,0,,1,,85.05,16.71
+V0894,2026-09-07,32,8,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Click & collect,0,0,1,2.5,,0,,1,,78.89,15.36
+V0895,2026-09-07,32,8,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,0,6.9,,1,0,0,,49.63,9.72
+V0896,2026-09-08,32,8,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Scan & go (app),1,0,1,2.6,1,0,,1,,74.66,16.23
+V0897,2026-09-08,32,8,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Staffed lane,0,0,0,7.6,,0,,1,,102.76,21.41
+V0898,2026-09-08,32,8,Comparison outlets,Taiping,Ipoh,Older shoppers,Staffed lane,0,0,1,2.4,,0,,1,,79.99,16.4
+V0899,2026-09-09,32,8,Pilot outlets,George Town,George Town,University students,Scan & go (app),1,1,1,2.7,1,0,,1,,38.86,8.35
+V0900,2026-09-09,32,8,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,0,0,1,8.2,1,0,,1,,188.86,41.25
+V0901,2026-09-09,32,8,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Staffed lane,1,0,1,9.0,,0,,0,,111.61,23.35
+V0902,2026-09-10,32,8,Pilot outlets,Cheras,Cheras,Older shoppers,Self-checkout kiosk,1,1,0,10.6,1,0,,1,,56.33,12.09
+V0903,2026-09-10,32,8,Pilot outlets,Cheras,Cheras,Working professionals,Staffed lane,1,0,0,4.4,,0,,1,,124.03,26.09
+V0904,2026-09-10,32,8,Pilot outlets,George Town,George Town,Older shoppers,Staffed lane,0,0,0,3.5,,0,,0,,65.36,13.18
+V0905,2026-09-10,32,8,Pilot outlets,George Town,George Town,University students,Staffed lane,1,0,0,7.9,,0,,1,,17.91,2.74
+V0906,2026-09-10,32,8,Comparison outlets,Kepong,Cheras,University students,Staffed lane,0,0,1,5.8,,0,,1,,34.52,6.39
+V0907,2026-09-10,32,8,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,0,2.2,,0,,0,,26.56,4.64
+V0908,2026-09-11,32,8,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,0,0,0,5.9,,0,,0,,81.08,16.64
+V0909,2026-09-11,32,8,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,1,1,1,4.1,,0,,1,,43.43,8.35
+V0910,2026-09-11,32,8,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Staffed lane,1,1,0,4.3,,0,,1,,54.91,10.88
+V0911,2026-09-12,32,8,Pilot outlets,George Town,George Town,Working professionals,Self-checkout kiosk,1,0,0,3.7,1,0,,1,,67.32,14.51
+V0912,2026-09-12,32,8,Pilot outlets,George Town,George Town,Young families,Staffed lane,0,0,1,3.8,,1,0,1,,102.18,21.28
+V0913,2026-09-12,32,8,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Self-checkout kiosk,1,1,1,2.5,1,0,,1,,58.01,12.46
+V0914,2026-09-13,32,8,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,0,0,0,13.8,,0,,0,,47.01,9.14
+V0915,2026-09-13,32,8,Comparison outlets,Kepong,Cheras,University students,Staffed lane,1,0,0,7.6,,0,,1,,40.82,7.78
+V0916,2026-09-13,32,8,Comparison outlets,Subang Jaya,Petaling Jaya,Gen Z & millennials,Staffed lane,0,0,0,5.2,,0,,0,,50.61,9.93
+V0917,2026-09-14,33,9,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,0,0,0,8.6,,0,,1,,102.51,21.35
+V0918,2026-09-14,33,9,Pilot outlets,George Town,George Town,Older shoppers,Self-checkout kiosk,1,1,0,7.5,1,1,1,1,,145.85,31.79
+V0919,2026-09-14,33,9,Pilot outlets,Johor Bahru,Johor Bahru,Working professionals,Click & collect,1,1,1,1.3,,0,,0,,68.52,13.07
+V0920,2026-09-14,33,9,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Click & collect,1,0,1,1.9,,0,,1,,44.09,7.7
+V0921,2026-09-14,33,9,Comparison outlets,Subang Jaya,Petaling Jaya,University students,Staffed lane,1,1,1,7.3,,0,,1,,46.03,8.93
+V0922,2026-09-15,33,9,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,1,0,1,9.4,,0,,1,,106.83,22.3
+V0923,2026-09-15,33,9,Comparison outlets,Kepong,Cheras,Working professionals,Staffed lane,0,0,1,3.8,,0,,1,,52.13,10.27
+V0924,2026-09-15,33,9,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,0,0,1,5.9,,1,1,1,,63.61,12.79
+V0925,2026-09-16,33,9,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,1,9.6,,0,,1,,79.31,16.25
+V0926,2026-09-16,33,9,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Self-checkout kiosk,1,0,1,3.8,1,1,1,0,,78.31,16.93
+V0927,2026-09-16,33,9,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Scan & go (app),0,0,0,9.2,0,1,1,1,,49.96,10.79
+V0928,2026-09-17,33,9,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,0,10.0,,0,,0,,81.6,16.75
+V0929,2026-09-18,33,9,Comparison outlets,Kepong,Cheras,University students,Staffed lane,0,0,1,3.5,,0,,1,,24.81,4.26
+V0930,2026-09-18,33,9,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Click & collect,1,0,0,3.3,,0,,1,,95.41,18.99
+V0931,2026-09-18,33,9,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,10.5,,0,,1,,81.15,16.65
+V0932,2026-09-19,33,9,Pilot outlets,Cheras,Cheras,Older shoppers,Self-checkout kiosk,0,0,0,13.9,0,1,1,0,,61.44,13.22
+V0933,2026-09-20,33,9,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,1,3.8,,1,0,0,,85.07,17.52
+V0934,2026-09-21,34,9,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,1,0,0,8.3,,0,,1,,53.0,10.46
+V0935,2026-09-21,34,9,Pilot outlets,Johor Bahru,Johor Bahru,Gen Z & millennials,Click & collect,1,1,0,2.8,,0,,1,,55.06,10.11
+V0936,2026-09-21,34,9,Comparison outlets,Kepong,Cheras,Value-conscious households,Staffed lane,0,0,1,7.6,,1,1,0,,134.51,28.39
+V0937,2026-09-22,34,9,Pilot outlets,Johor Bahru,Johor Bahru,Young families,Self-checkout kiosk,0,0,0,4.0,1,0,,1,,62.66,13.49
+V0938,2026-09-22,34,9,Comparison outlets,Kepong,Cheras,Young families,Staffed lane,0,0,1,4.3,,0,,1,,102.71,21.4
+V0939,2026-09-22,34,9,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,0,6.1,,1,1,1,,99.59,20.71
+V0940,2026-09-23,34,9,Pilot outlets,Petaling Jaya,Petaling Jaya,Older shoppers,Staffed lane,1,0,1,7.6,,0,,1,,122.32,25.71
+V0941,2026-09-23,34,9,Comparison outlets,Subang Jaya,Petaling Jaya,Older shoppers,Staffed lane,0,0,0,5.5,,1,1,1,,79.15,16.21
+V0942,2026-09-24,34,9,Pilot outlets,George Town,George Town,Value-conscious households,Self-checkout kiosk,1,1,1,4.4,1,0,,0,,51.54,11.04
+V0943,2026-09-24,34,9,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Self-checkout kiosk,0,0,0,3.7,1,0,,1,,49.31,10.55
+V0944,2026-09-24,34,9,Pilot outlets,Johor Bahru,Johor Bahru,Older shoppers,Staffed lane,1,0,1,5.8,,0,,1,,76.83,15.7
+V0945,2026-09-24,34,9,Pilot outlets,Petaling Jaya,Petaling Jaya,University students,Self-checkout kiosk,1,0,1,14.4,1,0,,1,,112.87,24.53
+V0946,2026-09-25,34,9,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,0,1,6.3,1,0,,1,,203.83,44.54
+V0947,2026-09-25,34,9,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,0,0,0,2.1,1,0,,0,,54.69,11.73
+V0948,2026-09-25,34,9,Pilot outlets,Ipoh,Ipoh,Working professionals,Scan & go (app),1,0,0,1.4,0,0,,1,,126.46,27.62
+V0949,2026-09-25,34,9,Pilot outlets,Petaling Jaya,Petaling Jaya,Young families,Staffed lane,0,0,1,2.0,,1,1,1,,163.51,34.77
+V0950,2026-09-26,34,9,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,1,0,1,6.7,,0,,1,,61.74,12.38
+V0951,2026-09-26,34,9,Pilot outlets,Ipoh,Ipoh,Young families,Click & collect,1,0,0,7.7,,0,,1,,101.1,20.24
+V0952,2026-09-26,34,9,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,0,0,1,2.8,,0,,0,,63.85,12.05
+V0953,2026-09-26,34,9,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Scan & go (app),1,0,0,4.5,0,0,,1,,127.51,27.85
+V0954,2026-09-27,34,9,Pilot outlets,Cheras,Cheras,Working professionals,Staffed lane,1,1,1,11.3,,0,,1,,65.0,13.1
+V0955,2026-09-27,34,9,Pilot outlets,George Town,George Town,Working professionals,Staffed lane,1,0,1,8.8,,0,,1,,151.97,32.23
+V0956,2026-09-27,34,9,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Scan & go (app),1,1,1,5.4,1,0,,1,,80.38,17.48
+V0957,2026-09-27,34,9,Comparison outlets,Skudai,Johor Bahru,Young families,Staffed lane,0,0,0,4.4,,0,,0,,90.56,18.72
+V0958,2026-09-28,35,9,Pilot outlets,George Town,George Town,Gen Z & millennials,Self-checkout kiosk,1,1,1,5.2,1,0,,1,,91.43,19.81
+V0959,2026-09-29,35,9,Pilot outlets,Ipoh,Ipoh,Older shoppers,Self-checkout kiosk,0,0,0,2.3,0,1,1,0,,74.8,16.16
+V0960,2026-09-30,35,9,Comparison outlets,Bayan Lepas,George Town,Value-conscious households,Staffed lane,0,0,0,6.5,,0,,1,,63.38,12.74
+V0961,2026-09-30,35,9,Pilot outlets,Cheras,Cheras,Older shoppers,Self-checkout kiosk,0,0,1,5.7,1,0,,1,,107.85,23.43
+V0962,2026-09-30,35,9,Pilot outlets,Ipoh,Ipoh,Working professionals,Staffed lane,1,1,0,11.1,,0,,1,,93.51,19.37
+V0963,2026-09-30,35,9,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,0,4.6,,1,0,1,,98.22,20.41
+V0964,2026-10-01,35,9,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,1,0,0,4.4,,1,1,0,,58.08,11.58
+V0965,2026-10-01,35,9,Pilot outlets,Cheras,Cheras,Gen Z & millennials,Staffed lane,0,0,0,1.5,,0,,1,,59.25,11.84
+V0966,2026-10-01,35,9,Pilot outlets,George Town,George Town,Gen Z & millennials,Click & collect,1,0,1,2.0,,1,1,1,,68.36,13.04
+V0967,2026-10-01,35,9,Pilot outlets,Ipoh,Ipoh,Working professionals,Staffed lane,1,0,1,4.6,,0,,1,,57.01,11.34
+V0968,2026-10-01,35,9,Comparison outlets,Skudai,Johor Bahru,University students,Staffed lane,0,0,1,19.3,,0,,1,,31.94,5.83
+V0969,2026-10-01,35,9,Comparison outlets,Skudai,Johor Bahru,University students,Staffed lane,1,0,0,5.9,,0,,0,,53.42,10.55
+V0970,2026-10-01,35,9,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,0,0,0,7.8,,0,,1,,52.73,10.4
+V0971,2026-10-02,35,9,Comparison outlets,Skudai,Johor Bahru,Gen Z & millennials,Staffed lane,0,0,1,10.0,,1,1,1,,46.93,9.12
+V0972,2026-10-02,35,9,Comparison outlets,Subang Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,1,11.5,,0,,0,,53.52,10.57
+V0973,2026-10-03,35,9,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,0,2.7,,0,,1,,36.37,6.8
+V0974,2026-10-03,35,9,Pilot outlets,George Town,George Town,Working professionals,Click & collect,0,0,0,0.9,,1,1,1,,49.11,8.8
+V0975,2026-10-03,35,9,Pilot outlets,Johor Bahru,Johor Bahru,Value-conscious households,Staffed lane,1,1,0,2.3,,0,,1,,61.76,12.39
+V0976,2026-10-03,35,9,Pilot outlets,Petaling Jaya,Petaling Jaya,Gen Z & millennials,Scan & go (app),1,0,1,6.5,1,0,,1,,42.91,9.24
+V0977,2026-10-04,35,9,Pilot outlets,George Town,George Town,Older shoppers,Staffed lane,0,0,1,1.3,,0,,1,,58.43,11.65
+V0978,2026-10-05,36,9,Pilot outlets,Ipoh,Ipoh,Older shoppers,Staffed lane,0,0,1,7.0,,0,,1,,45.37,8.78
+V0979,2026-10-06,36,9,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,0,0,1,5.6,,0,,1,,55.26,10.96
+V0980,2026-10-06,36,9,Pilot outlets,Cheras,Cheras,Young families,Staffed lane,0,0,1,2.4,,0,,1,,137.47,29.04
+V0981,2026-10-06,36,9,Pilot outlets,George Town,George Town,Young families,Self-checkout kiosk,1,0,0,16.0,1,0,,0,,80.61,17.43
+V0982,2026-10-06,36,9,Pilot outlets,George Town,George Town,Value-conscious households,Self-checkout kiosk,1,0,0,5.1,1,0,,1,,58.77,12.63
+V0983,2026-10-06,36,9,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Self-checkout kiosk,1,1,1,25.4,0,0,,1,,110.43,23.99
+V0984,2026-10-07,36,9,Comparison outlets,Taiping,Ipoh,Gen Z & millennials,Staffed lane,1,1,0,3.0,,0,,1,,47.73,9.3
+V0985,2026-10-08,36,9,Comparison outlets,Kepong,Cheras,Older shoppers,Staffed lane,0,0,1,28.8,,1,1,1,,77.6,15.87
+V0986,2026-10-08,36,9,Comparison outlets,Taiping,Ipoh,Working professionals,Staffed lane,1,0,0,4.1,,0,,1,,50.3,9.87
+V0987,2026-10-09,36,9,Comparison outlets,Bayan Lepas,George Town,Working professionals,Staffed lane,0,0,1,7.8,,0,,0,,61.49,12.33
+V0988,2026-10-09,36,9,Pilot outlets,Ipoh,Ipoh,Working professionals,Click & collect,0,0,0,1.5,,0,,1,,41.42,7.11
+V0989,2026-10-09,36,9,Pilot outlets,Petaling Jaya,Petaling Jaya,Working professionals,Scan & go (app),1,0,0,1.9,1,0,,1,,99.27,21.64
+V0990,2026-10-09,36,9,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,0,0,1,4.2,,0,,1,,30.31,5.47
+V0991,2026-10-09,36,9,Comparison outlets,Taiping,Ipoh,University students,Staffed lane,0,0,0,7.2,,0,,1,,42.67,8.19
+V0992,2026-10-10,36,9,Comparison outlets,Bayan Lepas,George Town,Gen Z & millennials,Staffed lane,1,1,0,14.5,,0,,0,,117.63,24.68
+V0993,2026-10-10,36,9,Pilot outlets,George Town,George Town,Older shoppers,Staffed lane,0,0,0,6.6,,0,,0,,96.88,20.11
+V0994,2026-10-10,36,9,Pilot outlets,Ipoh,Ipoh,Value-conscious households,Staffed lane,0,0,0,5.7,,0,,0,,66.54,13.44
+V0995,2026-10-10,36,9,Pilot outlets,Petaling Jaya,Petaling Jaya,Value-conscious households,Staffed lane,0,0,0,3.5,,1,1,0,,40.7,7.75
+V0996,2026-10-10,36,9,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,1,0,1,4.8,,0,,0,,48.01,9.36
+V0997,2026-10-10,36,9,Comparison outlets,Taiping,Ipoh,Value-conscious households,Staffed lane,1,0,1,3.6,,0,,0,,85.82,17.68
+V0998,2026-10-11,36,9,Pilot outlets,Ipoh,Ipoh,Gen Z & millennials,Staffed lane,0,0,1,8.3,,1,1,1,,42.27,8.1
+V0999,2026-10-11,36,9,Comparison outlets,Skudai,Johor Bahru,Value-conscious households,Staffed lane,0,0,0,8.3,,0,,1,,72.63,14.78
+V1000,2026-10-11,36,9,Comparison outlets,Skudai,Johor Bahru,Working professionals,Staffed lane,0,0,1,10.5,,1,1,1,,43.59,8.39

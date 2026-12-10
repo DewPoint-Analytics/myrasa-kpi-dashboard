@@ -1,0 +1,7 @@
+kpi,name,rule,threshold,unit
+K1,Smart task completion (unassisted),Pilot level at least 90%,90,%
+K2,Checkout time P90,Effect vs comparison at most −1.0 min,-1.0,min
+K3,Customer effort (% easy),Effect vs comparison at least +5 pts,5,pts
+K4,Service recovery within standard,Pilot level at least 80%,80,%
+K5,90-day repeat purchase,Effect vs comparison above +2 pts,2,pts
+K6,Contribution per outlet,Effect vs comparison at least RM 0,0,RM k
